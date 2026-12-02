@@ -1,0 +1,241 @@
+quantity,value
+km/bins[0],0.0
+km/bins[1],2.5
+km/bins[2],5.0
+km/bins[3],10.0
+km/bins[4],15.0
+km/bins[5],20.0
+km/bins[6],30.0
+km/bins[7],40.0
+km/bins[8],60.0
+km/bins[9],10000.0
+km/centres[0],1.25
+km/centres[1],3.5355339059327378
+km/centres[2],7.0710678118654755
+km/centres[3],12.24744871391589
+km/centres[4],17.320508075688775
+km/centres[5],24.49489742783178
+km/centres[6],34.64101615137755
+km/centres[7],48.98979485566356
+km/centres[8],90.0
+km/master[0],0.8883121989679443
+km/master[1],0.5160223254568006
+km/master[2],0.26273229575462087
+km/master[3],-0.06767843036865406
+km/master[4],-0.24442858322953473
+km/master[5],-0.35969460678913645
+km/master[6],-0.4504226066560239
+km/master[7],-0.498140927199454
+km/master[8],-0.5069286745423379
+km/q25[0],0.7664258391119811
+km/q25[1],0.1789912833630907
+km/q25[2],-0.06931483677686243
+km/q25[3],-0.37772914181743694
+km/q25[4],-0.5169956217668283
+km/q25[5],-0.6031175605473263
+km/q25[6],-0.6679435332421684
+km/q25[7],-0.7506937798735585
+km/q25[8],-0.8014463179097971
+km/q75[0],1.0659601675085582
+km/q75[1],0.7105280275049349
+km/q75[2],0.762440668034009
+km/q75[3],0.32622672153395343
+km/q75[4],0.0742132654187759
+km/q75[5],-0.08709817695501662
+km/q75[6],-0.21314216659580576
+km/q75[7],-0.22701179482266343
+km/q75[8],-0.24098670094464644
+km/resid_iqr[0],0.299534328396577
+km/resid_iqr[1],0.5315367441418443
+km/resid_iqr[2],0.8317555048108716
+km/resid_iqr[3],0.7039558633513904
+km/resid_iqr[4],0.5912088871856043
+km/resid_iqr[5],0.5160193835923098
+km/resid_iqr[6],0.4548013666463626
+km/resid_iqr[7],0.523681985050895
+km/resid_iqr[8],0.5604596169651507
+km/R2,0.48064210782692385
+km/ncity,593
+km/region_medians/Central and Southern Asia[0],0.9780032623351521
+km/region_medians/Central and Southern Asia[1],0.6830893039022794
+km/region_medians/Central and Southern Asia[2],0.3910752688197706
+km/region_medians/Central and Southern Asia[3],0.04114624856025773
+km/region_medians/Central and Southern Asia[4],-0.23298031893249221
+km/region_medians/Central and Southern Asia[5],-0.41854010656961177
+km/region_medians/Central and Southern Asia[6],-0.5439585311837288
+km/region_medians/Central and Southern Asia[7],-0.6064587868119105
+km/region_medians/Central and Southern Asia[8],-0.5607172424099474
+km/region_medians/Eastern and South-Eastern Asia[0],0.9076908070745188
+km/region_medians/Eastern and South-Eastern Asia[1],0.48586573433534286
+km/region_medians/Eastern and South-Eastern Asia[2],0.20256908567421694
+km/region_medians/Eastern and South-Eastern Asia[3],-0.0848719439789198
+km/region_medians/Eastern and South-Eastern Asia[4],-0.2455780093711175
+km/region_medians/Eastern and South-Eastern Asia[5],-0.36382085270926606
+km/region_medians/Eastern and South-Eastern Asia[6],-0.41886454045815125
+km/region_medians/Eastern and South-Eastern Asia[7],-0.5071352806949585
+km/region_medians/Eastern and South-Eastern Asia[8],-0.4688284770699167
+km/region_medians/Europe[0],0.8277691512653218
+km/region_medians/Europe[1],0.3609827940893966
+km/region_medians/Europe[2],0.10475083366523663
+km/region_medians/Europe[3],-0.19400926291047058
+km/region_medians/Europe[4],-0.28254658996996806
+km/region_medians/Europe[5],-0.3571448964453551
+km/region_medians/Europe[6],-0.4010480292787507
+km/region_medians/Europe[7],-0.38928873062009556
+km/region_medians/Europe[8],-0.39778591758138204
+km/region_medians/Latin America and the Caribbean[0],0.9674921501327798
+km/region_medians/Latin America and the Caribbean[1],0.6600533465945934
+km/region_medians/Latin America and the Caribbean[2],0.19630980211695923
+km/region_medians/Latin America and the Caribbean[3],-0.15739897654872256
+km/region_medians/Latin America and the Caribbean[4],-0.3654652846112011
+km/region_medians/Latin America and the Caribbean[5],-0.48210291367575503
+km/region_medians/Latin America and the Caribbean[6],-0.5133699898107618
+km/region_medians/Latin America and the Caribbean[7],-0.5883774692883273
+km/region_medians/Latin America and the Caribbean[8],-0.7811326993530203
+km/region_medians/Northern Africa and Western Asia[0],0.680337134091185
+km/region_medians/Northern Africa and Western Asia[1],0.39113501927420324
+km/region_medians/Northern Africa and Western Asia[2],0.43930598597403425
+km/region_medians/Northern Africa and Western Asia[3],0.19099533401790614
+km/region_medians/Northern Africa and Western Asia[4],0.08423877070580568
+km/region_medians/Northern Africa and Western Asia[5],-0.1075446341567976
+km/region_medians/Northern Africa and Western Asia[6],-0.36832618539594963
+km/region_medians/Northern Africa and Western Asia[7],-0.40005074776172295
+km/region_medians/Northern Africa and Western Asia[8],-0.48059549963225556
+km/region_medians/Northern America[0],0.9356067784450844
+km/region_medians/Northern America[1],0.6080912261419962
+km/region_medians/Northern America[2],0.5036348339577743
+km/region_medians/Northern America[3],0.15289847295354414
+km/region_medians/Northern America[4],-0.13878374341908448
+km/region_medians/Northern America[5],-0.3261956981604458
+km/region_medians/Northern America[6],-0.353634085365789
+km/region_medians/Northern America[7],-0.36470347069074716
+km/region_medians/Northern America[8],-0.46495516673768056
+km/region_medians/Sub-Saharan Africa[0],0.8259553022579171
+km/region_medians/Sub-Saharan Africa[1],0.26317894802862873
+km/region_medians/Sub-Saharan Africa[2],-0.09552254942409817
+km/region_medians/Sub-Saharan Africa[3],-0.3713651845833186
+km/region_medians/Sub-Saharan Africa[4],-0.43522763092599953
+km/region_medians/Sub-Saharan Africa[5],-0.4466583396601725
+km/region_medians/Sub-Saharan Africa[6],-0.45098621512370074
+km/region_medians/Sub-Saharan Africa[7],-0.3824209852216555
+km/region_medians/Sub-Saharan Africa[8],-0.39258131048730527
+scaled/bins[0],0.0
+scaled/bins[1],0.125
+scaled/bins[2],0.25
+scaled/bins[3],0.5
+scaled/bins[4],0.75
+scaled/bins[5],1.0
+scaled/bins[6],1.5
+scaled/bins[7],2.0
+scaled/bins[8],3.0
+scaled/bins[9],100.0
+scaled/centres[0],0.0625
+scaled/centres[1],0.1767766952966369
+scaled/centres[2],0.3535533905932738
+scaled/centres[3],0.6123724356957945
+scaled/centres[4],0.8660254037844386
+scaled/centres[5],1.224744871391589
+scaled/centres[6],1.7320508075688772
+scaled/centres[7],2.449489742783178
+scaled/centres[8],4.5
+scaled/master[0],1.1709298948572564
+scaled/master[1],0.8207206233386366
+scaled/master[2],0.3257278640997979
+scaled/master[3],-0.0567199137622934
+scaled/master[4],-0.32256673033797173
+scaled/master[5],-0.5723194179503488
+scaled/master[6],-0.6528666366225533
+scaled/master[7],-0.45266449949122034
+scaled/master[8],0.10293261432907952
+scaled/q25[0],1.030791606009446
+scaled/q25[1],0.715146676222427
+scaled/q25[2],0.25369055985983135
+scaled/q25[3],-0.15886519816998562
+scaled/q25[4],-0.4793186019614055
+scaled/q25[5],-0.7419314994211814
+scaled/q25[6],-0.8745321946769675
+scaled/q25[7],-0.7757644938452646
+scaled/q25[8],-0.33460821222512716
+scaled/q75[0],1.2757219141205263
+scaled/q75[1],0.9358473639312688
+scaled/q75[2],0.3815230963765459
+scaled/q75[3],0.035678546122342
+scaled/q75[4],-0.20599693200468458
+scaled/q75[5],-0.4291785377835683
+scaled/q75[6],-0.43430671639974444
+scaled/q75[7],-0.1674620287214813
+scaled/q75[8],0.36700551195034875
+scaled/resid_iqr[0],0.24493030811108013
+scaled/resid_iqr[1],0.22070068770884171
+scaled/resid_iqr[2],0.12783253651671456
+scaled/resid_iqr[3],0.19454374429232763
+scaled/resid_iqr[4],0.2733216699567209
+scaled/resid_iqr[5],0.312752961637613
+scaled/resid_iqr[6],0.440225478277223
+scaled/resid_iqr[7],0.6083024651237833
+scaled/resid_iqr[8],0.7016137241754759
+scaled/R2,0.8204007857182769
+scaled/ncity,593
+scaled/region_medians/Central and Southern Asia[0],1.13875574947159
+scaled/region_medians/Central and Southern Asia[1],0.8259748143737957
+scaled/region_medians/Central and Southern Asia[2],0.33909753588631086
+scaled/region_medians/Central and Southern Asia[3],-0.0567199137622934
+scaled/region_medians/Central and Southern Asia[4],-0.3131665228591773
+scaled/region_medians/Central and Southern Asia[5],-0.6009502767715116
+scaled/region_medians/Central and Southern Asia[6],-0.6905589691092561
+scaled/region_medians/Central and Southern Asia[7],-0.5403569969799269
+scaled/region_medians/Central and Southern Asia[8],0.3380928071554455
+scaled/region_medians/Eastern and South-Eastern Asia[0],1.2078011599707743
+scaled/region_medians/Eastern and South-Eastern Asia[1],0.816061647820985
+scaled/region_medians/Eastern and South-Eastern Asia[2],0.3242178598003119
+scaled/region_medians/Eastern and South-Eastern Asia[3],-0.037151669402899254
+scaled/region_medians/Eastern and South-Eastern Asia[4],-0.2804358340391072
+scaled/region_medians/Eastern and South-Eastern Asia[5],-0.5391508393453939
+scaled/region_medians/Eastern and South-Eastern Asia[6],-0.6406731823146407
+scaled/region_medians/Eastern and South-Eastern Asia[7],-0.45266449949122034
+scaled/region_medians/Eastern and South-Eastern Asia[8],-0.023247895823286895
+scaled/region_medians/Europe[0],1.1277745041674045
+scaled/region_medians/Europe[1],0.8083986719894063
+scaled/region_medians/Europe[2],0.2951287705308456
+scaled/region_medians/Europe[3],-0.04029468631294103
+scaled/region_medians/Europe[4],-0.3195710535917824
+scaled/region_medians/Europe[5],-0.44711309053463094
+scaled/region_medians/Europe[6],-0.5324605987410153
+scaled/region_medians/Europe[7],-0.1040258568924066
+scaled/region_medians/Europe[8],-0.5282346758557946
+scaled/region_medians/Latin America and the Caribbean[0],1.1810133424291733
+scaled/region_medians/Latin America and the Caribbean[1],0.8526585883884391
+scaled/region_medians/Latin America and the Caribbean[2],0.3320071281105293
+scaled/region_medians/Latin America and the Caribbean[3],-0.05795653590033044
+scaled/region_medians/Latin America and the Caribbean[4],-0.3538844636547274
+scaled/region_medians/Latin America and the Caribbean[5],-0.6560575517719175
+scaled/region_medians/Latin America and the Caribbean[6],-0.7643531278778284
+scaled/region_medians/Latin America and the Caribbean[7],-0.6062034915073407
+scaled/region_medians/Latin America and the Caribbean[8],0.050559190291812134
+scaled/region_medians/Northern Africa and Western Asia[0],1.1477069956260197
+scaled/region_medians/Northern Africa and Western Asia[1],0.8088337796866664
+scaled/region_medians/Northern Africa and Western Asia[2],0.32879872331403837
+scaled/region_medians/Northern Africa and Western Asia[3],-0.05106665292833111
+scaled/region_medians/Northern Africa and Western Asia[4],-0.31895561506465514
+scaled/region_medians/Northern Africa and Western Asia[5],-0.5309664942555437
+scaled/region_medians/Northern Africa and Western Asia[6],-0.6559290273993232
+scaled/region_medians/Northern Africa and Western Asia[7],-0.44722089476389326
+scaled/region_medians/Northern Africa and Western Asia[8],0.27672142424657087
+scaled/region_medians/Northern America[0],0.9775973395588806
+scaled/region_medians/Northern America[1],0.7156913823627017
+scaled/region_medians/Northern America[2],0.3146795452640808
+scaled/region_medians/Northern America[3],-0.02633837850332838
+scaled/region_medians/Northern America[4],-0.25861175982485274
+scaled/region_medians/Northern America[5],-0.4603836877088239
+scaled/region_medians/Northern America[6],-0.5040662435742034
+scaled/region_medians/Northern America[7],-0.429927754604694
+scaled/region_medians/Northern America[8],-0.8828165033141082
+scaled/region_medians/Sub-Saharan Africa[0],1.3119065265737295
+scaled/region_medians/Sub-Saharan Africa[1],0.9204383295415139
+scaled/region_medians/Sub-Saharan Africa[2],0.3271919332031669
+scaled/region_medians/Sub-Saharan Africa[3],-0.14063963424715614
+scaled/region_medians/Sub-Saharan Africa[4],-0.4593326775854152
+scaled/region_medians/Sub-Saharan Africa[5],-0.7452484287171475
+scaled/region_medians/Sub-Saharan Africa[6],-0.6594157454374914
+scaled/region_medians/Sub-Saharan Africa[7],-0.4692328759051353
+scaled/region_medians/Sub-Saharan Africa[8],0.10000628617638346

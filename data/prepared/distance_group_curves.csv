@@ -1,0 +1,145 @@
+cohort,grouping,group,unit,bin_index,median,q25,q75,n,group_cities
+city_median,world_region,Australia and New Zealand,scaled,0,15.445904908861982,12.41153471503306,18.480275102690904,2,2
+city_median,world_region,Australia and New Zealand,scaled,1,4.777156151723796,3.9693781990842094,5.5849341043633824,2,2
+city_median,world_region,Australia and New Zealand,scaled,2,2.011402070510239,1.9964824277958384,2.0263217132246396,2,2
+city_median,world_region,Australia and New Zealand,scaled,3,0.9244930613456461,0.7317991595305648,1.1171869631607274,2,2
+city_median,world_region,Australia and New Zealand,scaled,4,0.4855436013405229,0.3341512980130208,0.636935904668025,2,2
+city_median,world_region,Australia and New Zealand,scaled,5,0.20573923225370272,0.18975252292687322,0.2217259415805322,2,2
+city_median,world_region,Australia and New Zealand,scaled,6,0.05051999973248757,0.04347083696552354,0.057569162499451584,2,2
+city_median,world_region,Australia and New Zealand,scaled,7,0.0,0.0,0.0,2,2
+city_median,world_region,Australia and New Zealand,scaled,8,0.0,0.0,0.0,1,2
+city_median,world_region,Central and Southern Asia,scaled,0,13.765760040530049,9.828530758822765,15.649840918398985,30,93
+city_median,world_region,Central and Southern Asia,scaled,1,6.699815842863243,5.330166609850009,8.84325401898988,92,93
+city_median,world_region,Central and Southern Asia,scaled,2,2.183220174587779,2.009820156695157,2.4684873949579833,93,93
+city_median,world_region,Central and Southern Asia,scaled,3,0.8775666010366859,0.7243558223676968,1.0893453050388096,93,93
+city_median,world_region,Central and Southern Asia,scaled,4,0.4758096761295482,0.3540753724802804,0.5926616850246811,93,93
+city_median,world_region,Central and Southern Asia,scaled,5,0.24945499844285274,0.17351973684210525,0.32357076049890493,93,93
+city_median,world_region,Central and Southern Asia,scaled,6,0.15983491946592002,0.09100217586074491,0.29177546581171354,93,93
+city_median,world_region,Central and Southern Asia,scaled,7,0.129049972542559,0.0,0.2604068263030353,93,93
+city_median,world_region,Central and Southern Asia,scaled,8,0.0,0.0,0.0,19,93
+city_median,world_region,Eastern and South-Eastern Asia,scaled,0,16.136608899831735,12.784180450671418,18.90375559572127,74,209
+city_median,world_region,Eastern and South-Eastern Asia,scaled,1,6.549965059399021,5.319040845356635,7.936933914793694,209,209
+city_median,world_region,Eastern and South-Eastern Asia,scaled,2,2.109699430149832,1.740493815328651,2.3988062699809256,209,209
+city_median,world_region,Eastern and South-Eastern Asia,scaled,3,0.9135235909938333,0.7276519666269369,1.1057183678671327,209,209
+city_median,world_region,Eastern and South-Eastern Asia,scaled,4,0.4736219142903796,0.3413434119019042,0.6327786463438151,209,209
+city_median,world_region,Eastern and South-Eastern Asia,scaled,5,0.2745316320081885,0.18123111486608098,0.37642229303494346,209,209
+city_median,world_region,Eastern and South-Eastern Asia,scaled,6,0.15676243013009836,0.05981781993216484,0.2891825144583963,209,209
+city_median,world_region,Eastern and South-Eastern Asia,scaled,7,0.048664494370815346,0.0,0.2744995718261614,209,209
+city_median,world_region,Eastern and South-Eastern Asia,scaled,8,0.0,0.0,0.0,65,209
+city_median,world_region,Europe,scaled,0,13.420679471949404,7.749967447440735,16.074325339553017,15,44
+city_median,world_region,Europe,scaled,1,6.433915846367443,4.674289941287404,8.193257216901795,44,44
+city_median,world_region,Europe,scaled,2,1.995514542289799,1.6630874151339698,2.3092666422078185,44,44
+city_median,world_region,Europe,scaled,3,0.9116838505965832,0.6372600080260544,1.1055951058149898,44,44
+city_median,world_region,Europe,scaled,4,0.47921391779693623,0.40557241565124474,0.6202740546637022,44,44
+city_median,world_region,Europe,scaled,5,0.34072894206900495,0.2555688299315548,0.521923208263452,44,44
+city_median,world_region,Europe,scaled,6,0.2302077383886001,0.0890654568802379,0.47048008931319635,44,44
+city_median,world_region,Europe,scaled,7,0.2192716011663553,0.0,0.9094875270697587,44,44
+city_median,world_region,Europe,scaled,8,0.0,0.0,0.0,11,44
+city_median,world_region,Latin America and the Caribbean,scaled,0,15.170969751157815,11.308333333333332,21.77230738313083,25,71
+city_median,world_region,Latin America and the Caribbean,scaled,1,7.149543124202344,5.508353446970864,9.174290901767455,70,71
+city_median,world_region,Latin America and the Caribbean,scaled,2,2.1479476588796977,1.8075233876372727,2.5189294709486045,71,71
+city_median,world_region,Latin America and the Caribbean,scaled,3,0.8722771950189455,0.6926347054947191,1.0567165183981615,71,71
+city_median,world_region,Latin America and the Caribbean,scaled,4,0.4144187617622931,0.2640395802683637,0.5393352366697317,71,71
+city_median,world_region,Latin America and the Caribbean,scaled,5,0.18948517162818848,0.11590186769330284,0.30872060080043084,71,71
+city_median,world_region,Latin America and the Caribbean,scaled,6,0.09142102710567442,0.0,0.19963803473991903,71,71
+city_median,world_region,Latin America and the Caribbean,scaled,7,0.0,0.0,0.09382379806950991,71,71
+city_median,world_region,Latin America and the Caribbean,scaled,8,0.0,0.0,0.0,22,71
+city_median,world_region,Northern Africa and Western Asia,scaled,0,14.09142199011498,10.754695677902147,19.45688330712831,16,49
+city_median,world_region,Northern Africa and Western Asia,scaled,1,6.572897203235735,4.735347341129487,9.010230160428328,47,49
+city_median,world_region,Northern Africa and Western Asia,scaled,2,2.1320565682425197,1.7830551641054646,2.5043245672555816,49,49
+city_median,world_region,Northern Africa and Western Asia,scaled,3,0.8752303289293135,0.6253549465772008,1.1811679198735465,49,49
+city_median,world_region,Northern Africa and Western Asia,scaled,4,0.45052226498075865,0.23190980142851803,0.620330270773465,49,49
+city_median,world_region,Northern Africa and Western Asia,scaled,5,0.2020668965309564,0.09102910952100587,0.37008543588307086,49,49
+city_median,world_region,Northern Africa and Western Asia,scaled,6,0.09021406727828746,0.0,0.2629399585921325,49,49
+city_median,world_region,Northern Africa and Western Asia,scaled,7,0.0,0.0,0.3183993602615936,49,49
+city_median,world_region,Northern Africa and Western Asia,scaled,8,0.0,0.0,0.0,20,49
+city_median,world_region,Northern America,scaled,0,9.50458939449375,8.111223780627256,20.39892812105927,24,56
+city_median,world_region,Northern America,scaled,1,5.19659020943111,4.191602639052036,6.679955321551954,56,56
+city_median,world_region,Northern America,scaled,2,2.0639351465810964,1.7351891177264291,2.3871434199398816,56,56
+city_median,world_region,Northern America,scaled,3,0.9414959656389699,0.6900552363121035,1.189568326587897,56,56
+city_median,world_region,Northern America,scaled,4,0.5312135763286885,0.3535952803497051,0.7118576435039697,56,56
+city_median,world_region,Northern America,scaled,5,0.3122535960097068,0.19118864574806782,0.4248672659387897,56,56
+city_median,world_region,Northern America,scaled,6,0.26804899633380463,0.07487811704779472,0.43728928474308126,56,56
+city_median,world_region,Northern America,scaled,7,0.1487009023083565,0.0,0.5773016084348186,56,56
+city_median,world_region,Northern America,scaled,8,0.0,0.0,0.0,15,56
+city_median,world_region,Sub-Saharan Africa,scaled,0,20.533906754618723,15.743300416430493,22.73320518495082,16,69
+city_median,world_region,Sub-Saharan Africa,scaled,1,8.326036866359447,6.4539709308109074,11.053696434506804,67,69
+city_median,world_region,Sub-Saharan Africa,scaled,2,2.1244344486531985,1.8853273137697515,2.3716041928316107,69,69
+city_median,world_region,Sub-Saharan Africa,scaled,3,0.7007268275076256,0.5602309678653405,0.9430012116028794,69,69
+city_median,world_region,Sub-Saharan Africa,scaled,4,0.3032282250194117,0.2053177106804867,0.4293700133148084,69,69
+city_median,world_region,Sub-Saharan Africa,scaled,5,0.15234375,0.09008638420403126,0.30341429589913377,69,69
+city_median,world_region,Sub-Saharan Africa,scaled,6,0.10044893378226712,0.0,0.28622938243191404,69,69
+city_median,world_region,Sub-Saharan Africa,scaled,7,0.0,0.0,0.21566379405896696,69,69
+city_median,world_region,Sub-Saharan Africa,scaled,8,0.0,0.0,0.0,19,69
+city_median,world_region,Australia and New Zealand,km,0,,,,0,2
+city_median,world_region,Australia and New Zealand,km,1,14.57669275147084,14.57669275147084,14.57669275147084,1,2
+city_median,world_region,Australia and New Zealand,km,2,6.277736519257878,4.728022518284746,7.827450520231009,2,2
+city_median,world_region,Australia and New Zealand,km,3,2.1125989192072514,1.5880982555885659,2.637099582825937,2,2
+city_median,world_region,Australia and New Zealand,km,4,1.519342321948611,1.004856344752388,2.033828299144834,2,2
+city_median,world_region,Australia and New Zealand,km,5,0.7990766579318067,0.5062652127697742,1.0918881030938392,2,2
+city_median,world_region,Australia and New Zealand,km,6,0.8253455295948366,0.500456325736566,1.1502347334531073,2,2
+city_median,world_region,Australia and New Zealand,km,7,0.41043467253015786,0.24612709034235103,0.5747422547179648,2,2
+city_median,world_region,Australia and New Zealand,km,8,0.06774462299192277,0.033872311495961385,0.10161693448788416,2,2
+city_median,world_region,Central and Southern Asia,km,0,9.508785726684595,7.150398762182809,13.421251898220415,46,93
+city_median,world_region,Central and Southern Asia,km,1,4.820469106607639,3.316327637057599,6.813622291021672,53,93
+city_median,world_region,Central and Southern Asia,km,2,2.4607940544531814,1.7189501882983267,7.746955400287318,93,93
+city_median,world_region,Central and Southern Asia,km,3,1.099375991700232,0.6503126052884215,2.723739431908035,93,93
+city_median,world_region,Central and Southern Asia,km,4,0.5592097280369803,0.34972473806612325,1.33673571686382,92,93
+city_median,world_region,Central and Southern Asia,km,5,0.36589889982092055,0.20432275833645755,0.7358700581275508,89,93
+city_median,world_region,Central and Southern Asia,km,6,0.24541290238784827,0.11517278617710584,0.357622805796871,85,93
+city_median,world_region,Central and Southern Asia,km,7,0.13723173552656942,0.049526285532766036,0.3216928605420345,79,93
+city_median,world_region,Central and Southern Asia,km,8,0.1564438848764358,0.0,0.274968381646178,45,93
+city_median,world_region,Eastern and South-Eastern Asia,km,0,8.085200740012642,6.562791265163474,11.802964640767922,125,209
+city_median,world_region,Eastern and South-Eastern Asia,km,1,3.0454471058869927,1.597068934860013,4.286940433926509,148,209
+city_median,world_region,Eastern and South-Eastern Asia,km,2,1.5582346262890145,0.8674125103202744,5.4488581314878894,209,209
+city_median,world_region,Eastern and South-Eastern Asia,km,3,0.7944606232576663,0.3746167603474706,1.7314102564102565,209,209
+city_median,world_region,Eastern and South-Eastern Asia,km,4,0.5196622185675389,0.23543709227086926,1.0066311683821927,204,209
+city_median,world_region,Eastern and South-Eastern Asia,km,5,0.3476922744629469,0.1075523076798243,0.599476129921869,194,209
+city_median,world_region,Eastern and South-Eastern Asia,km,6,0.22718876766601337,0.04025693767773823,0.45619823171144913,163,209
+city_median,world_region,Eastern and South-Eastern Asia,km,7,0.14098872215881125,0.0,0.3327178173047935,125,209
+city_median,world_region,Eastern and South-Eastern Asia,km,8,0.0,0.0,0.19036675696708072,87,209
+city_median,world_region,Europe,km,0,6.7396417745454915,5.348616228738496,9.913141150137708,34,44
+city_median,world_region,Europe,km,1,2.296126696707497,1.3729155432547953,4.1406157158196315,38,44
+city_median,world_region,Europe,km,2,1.2644651416671073,0.5572406765011564,1.7891389533963802,44,44
+city_median,world_region,Europe,km,3,0.6399360938155094,0.3592564445592929,0.9346755653860448,44,44
+city_median,world_region,Europe,km,4,0.4908667183305817,0.21916679546778584,0.6754414128557753,43,44
+city_median,world_region,Europe,km,5,0.3384649930390264,0.16981588879177556,0.6860659533557683,39,44
+city_median,world_region,Europe,km,6,0.2412872896931995,0.0,0.3785854688408812,27,44
+city_median,world_region,Europe,km,7,0.0641417525155551,0.0,0.2108411600300623,22,44
+city_median,world_region,Europe,km,8,0.0,0.0,0.0,11,44
+city_median,world_region,Latin America and the Caribbean,km,0,9.279625828291557,7.022309506578585,12.510240884273514,35,71
+city_median,world_region,Latin America and the Caribbean,km,1,4.571443395247484,2.4607229809328506,6.996540556771214,55,71
+city_median,world_region,Latin America and the Caribbean,km,2,1.5714834155885602,0.8261886723330131,3.191033270759209,71,71
+city_median,world_region,Latin America and the Caribbean,km,3,0.6629646768471387,0.30410869602800716,1.4029769925462094,71,71
+city_median,world_region,Latin America and the Caribbean,km,4,0.363348531022349,0.18083559895564905,0.7600135262080171,70,71
+city_median,world_region,Latin America and the Caribbean,km,5,0.2387323734574472,0.051337382350577575,0.4745630583660956,66,71
+city_median,world_region,Latin America and the Caribbean,km,6,0.11211351517236984,0.0,0.3216588282284703,58,71
+city_median,world_region,Latin America and the Caribbean,km,7,0.07893874119182372,0.0,0.224302540968308,48,71
+city_median,world_region,Latin America and the Caribbean,km,8,0.0,0.0,0.04339162987500974,31,71
+city_median,world_region,Northern Africa and Western Asia,km,0,4.790417225700656,3.9891012600080953,7.055928205526139,18,49
+city_median,world_region,Northern Africa and Western Asia,km,1,2.4672927844089383,0.9989921793871699,6.290759742180929,26,49
+city_median,world_region,Northern Africa and Western Asia,km,2,2.6027373222501913,0.8878035163642447,10.193979933110368,49,49
+city_median,world_region,Northern Africa and Western Asia,km,3,1.4424994287120532,0.5523910946615977,3.4817652803308827,48,49
+city_median,world_region,Northern Africa and Western Asia,km,4,0.9534458579585295,0.313999623564841,1.9565217391304348,45,49
+city_median,world_region,Northern Africa and Western Asia,km,5,0.6735443259311068,0.23215502555366269,1.2640128816599407,41,49
+city_median,world_region,Northern Africa and Western Asia,km,6,0.29828154216009256,0.15068566556377377,0.7844584653042377,35,49
+city_median,world_region,Northern Africa and Western Asia,km,7,0.13173518381952684,0.0,0.4965637166653519,34,49
+city_median,world_region,Northern Africa and Western Asia,km,8,0.10954874230810753,0.04875290246168189,0.45895076542716207,27,49
+city_median,world_region,Northern America,km,0,8.621975381008205,5.859966490392167,11.589626239511825,25,56
+city_median,world_region,Northern America,km,1,4.063099046720687,2.777521821272437,5.700969961537473,28,56
+city_median,world_region,Northern America,km,2,3.1898584235472787,1.7691456728233081,6.95741249376037,56,56
+city_median,world_region,Northern America,km,3,1.432444534303194,0.8714417296354471,2.431097870317761,56,56
+city_median,world_region,Northern America,km,4,0.686282345755711,0.4650083576561036,1.5004682758546894,56,56
+city_median,world_region,Northern America,km,5,0.4653898422175654,0.27377477438224135,0.8556307458191101,54,56
+city_median,world_region,Northern America,km,6,0.4012267657269029,0.22300950656703003,0.6685696820111513,52,56
+city_median,world_region,Northern America,km,7,0.35593115467510905,0.16504919499105544,0.6785677749360614,53,56
+city_median,world_region,Northern America,km,8,0.23541713734251535,0.04856049733336721,0.4269928210500166,34,56
+city_median,world_region,Sub-Saharan Africa,km,0,6.69815668202765,4.900811430668853,10.053033502832026,43,69
+city_median,world_region,Sub-Saharan Africa,km,1,1.8544938320800544,0.6690614379993303,3.738206570220929,54,69
+city_median,world_region,Sub-Saharan Africa,km,2,0.8025598893020843,0.182020982830911,2.1101275480261354,69,69
+city_median,world_region,Sub-Saharan Africa,km,3,0.34459862268395797,0.08243341055841055,0.7917221699412593,66,69
+city_median,world_region,Sub-Saharan Africa,km,4,0.280204362558238,0.0,0.662439611809499,57,69
+city_median,world_region,Sub-Saharan Africa,km,5,0.20557001892471533,0.0,0.5084281472639108,50,69
+city_median,world_region,Sub-Saharan Africa,km,6,0.13542562138721567,0.0,0.3419299275780209,40,69
+city_median,world_region,Sub-Saharan Africa,km,7,0.05679842756113943,0.0,0.2937716615698267,29,69
+city_median,world_region,Sub-Saharan Africa,km,8,0.047076032032150356,0.0,0.1747809290588137,17,69

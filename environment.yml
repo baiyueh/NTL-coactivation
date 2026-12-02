@@ -1,0 +1,27 @@
+name: city-coactivation
+channels:
+- conda-forge
+- nodefaults
+dependencies:
+- python=3.12.15
+- pip
+- pip:
+  - numpy==2.1.0
+  - pandas==2.2.3
+  - scipy==1.15.3
+  - matplotlib==3.11.2
+  - pyarrow==21.0.0
+  - geopandas==1.0.1
+  - shapely==2.0.6
+  - pyproj==3.6.1
+  - rasterio==1.4.4
+  - h5py==3.12.1
+  - networkx==3.4.2
+  - statsmodels==0.14.4
+  - nbformat==5.10.4
+  - nbclient==0.10.2
+  - ipykernel==6.29.5
+  - h3==4.4.2
+  - Pillow==13.0.0
+  - jupyterlab==4.6.4
+  - nbconvert==7.17.2

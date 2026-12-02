@@ -1,0 +1,14 @@
+.env
+.env.*
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+manuscript/
+data/observations/
+results/resolution_selection/
+results/recomputed_*/
+results/full_analyses/
+results/network_sensitivities/
+results/distance_profiles/
+results/figure_inputs/
+results/open_buildings/

@@ -1,0 +1,986 @@
+quantity,value
+grid[0],0.1
+grid[1],0.1081180751076608
+grid[2],0.11689518164985782
+grid[3],0.1263848202934298
+grid[4],0.13664483492953255
+grid[5],0.1477377652598511
+grid[6],0.15973122800602543
+grid[7],0.1726983290659435
+grid[8],0.18671810912919196
+grid[9],0.2018760254679039
+grid[10],0.21826447283974873
+grid[11],0.23598334667821944
+grid[12],0.25514065200312885
+grid[13],0.2758531617629183
+grid[14],0.2982471286216891
+grid[15],0.32245905452963947
+grid[16],0.3486365227678085
+grid[17],0.37693909753883614
+grid[18],0.4075392965871777
+grid[19],0.44062364277735716
+grid[20],0.47639380104013407
+grid[21],0.5150678076168124
+grid[22],0.556881399094527
+grid[23],0.602089449333613
+grid[24],0.6509675230458171
+grid[25],0.7038135554931555
+grid[26],0.7609496685459878
+grid[27],0.822724134170047
+grid[28],0.8895134973108234
+grid[29],0.9617248711152965
+grid[30],1.03979841848149
+grid[31],1.1242100350620867
+grid[32],1.2154742500762865
+grid[33],1.3141473626117561
+grid[34],1.4208308325339223
+grid[35],1.536174946671828
+grid[36],1.6608827826277157
+grid[37],1.7957144943716399
+grid[38],1.9414919457438806
+grid[39],2.0991037201085545
+grid[40],2.2695105366946686
+grid[41],2.453751106639818
+grid[42],2.652948464431896
+grid[43],2.8683168133420103
+grid[44],3.1011689265747786
+grid[45],3.3529241492495565
+grid[46],3.6251170499885332
+grid[47],3.919406774847219
+grid[48],4.237587160604064
+grid[49],4.581597669054491
+grid[50],4.9535352089591695
+grid[51],5.355666917706899
+grid[52],5.790443980602486
+grid[53],6.260516572014821
+grid[54],6.768750009458534
+grid[55],7.318242219076174
+grid[56],7.912342618981323
+grid[57],8.55467253556568
+grid[58],9.249147277217336
+grid[59],10.0
+ccdf_all[0],0.9803550416943777
+ccdf_all[1],0.9768485360072304
+ccdf_all[2],0.9718818744564384
+ccdf_all[3],0.9658515373203049
+ccdf_all[4],0.9577172967718831
+ccdf_all[5],0.9501841714841152
+ccdf_all[6],0.9397541822274518
+ccdf_all[7],0.9300809160826043
+ccdf_all[8],0.9180202418103375
+ccdf_all[9],0.904000613904947
+ccdf_all[10],0.8913345611432274
+ccdf_all[11],0.8767713715659692
+ccdf_all[12],0.858556726522399
+ccdf_all[13],0.8349895977217305
+ccdf_all[14],0.8131810508006344
+ccdf_all[15],0.7917796422298392
+ccdf_all[16],0.7685429136610904
+ccdf_all[17],0.744099691342235
+ccdf_all[18],0.7162842550433997
+ccdf_all[19],0.6891871727971897
+ccdf_all[20],0.6613781313415528
+ccdf_all[21],0.6313436844528573
+ccdf_all[22],0.5996529731757644
+ccdf_all[23],0.5702708002933101
+ccdf_all[24],0.5417668525434423
+ccdf_all[25],0.5153689398202623
+ccdf_all[26],0.4874895550894426
+ccdf_all[27],0.45654490885216825
+ccdf_all[28],0.4287998158285159
+ccdf_all[29],0.40015091829948335
+ccdf_all[30],0.3707325079722379
+ccdf_all[31],0.34088777476509613
+ccdf_all[32],0.3102905816749373
+ccdf_all[33],0.27971896795757234
+ccdf_all[34],0.2505819307310585
+ccdf_all[35],0.22123173206459645
+ccdf_all[36],0.19306884261864565
+ccdf_all[37],0.16501466550706845
+ccdf_all[38],0.13831832676796096
+ccdf_all[39],0.11407121297385792
+ccdf_all[40],0.09097943418427379
+ccdf_all[41],0.06985087225661224
+ccdf_all[42],0.05184299380979174
+ccdf_all[43],0.03698350983100562
+ccdf_all[44],0.025089101481898357
+ccdf_all[45],0.016351614058423336
+ccdf_all[46],0.010103852253542711
+ccdf_all[47],0.005680752374618403
+ccdf_all[48],0.003284817789601102
+ccdf_all[49],0.0015837894988147694
+ccdf_all[50],0.0006458791630429284
+ccdf_all[51],0.00025792534233726183
+ccdf_all[52],9.805426237619042e-05
+ccdf_all[53],3.4105830391650827e-05
+ccdf_all[54],4.263228798984109e-06
+ccdf_all[55],0.0
+ccdf_all[56],0.0
+ccdf_all[57],0.0
+ccdf_all[58],0.0
+ccdf_all[59],0.0
+n_cells,469128
+ccdf_region/Central and Southern Asia[0],0.9809184333208562
+ccdf_region/Central and Southern Asia[1],0.9768860380440331
+ccdf_region/Central and Southern Asia[2],0.9726239493653657
+ccdf_region/Central and Southern Asia[3],0.9659628407118794
+ccdf_region/Central and Southern Asia[4],0.9608500357300848
+ccdf_region/Central and Southern Asia[5],0.9545377207608806
+ccdf_region/Central and Southern Asia[6],0.9423044203219111
+ccdf_region/Central and Southern Asia[7],0.9317300166740395
+ccdf_region/Central and Southern Asia[8],0.9200241603430088
+ccdf_region/Central and Southern Asia[9],0.9054258685813454
+ccdf_region/Central and Southern Asia[10],0.8934392758702828
+ccdf_region/Central and Southern Asia[11],0.8795726001293089
+ccdf_region/Central and Southern Asia[12],0.8623030591758261
+ccdf_region/Central and Southern Asia[13],0.8361265185286011
+ccdf_region/Central and Southern Asia[14],0.8167046653282064
+ccdf_region/Central and Southern Asia[15],0.7928761016776126
+ccdf_region/Central and Southern Asia[16],0.7710807499914929
+ccdf_region/Central and Southern Asia[17],0.7462058052880525
+ccdf_region/Central and Southern Asia[18],0.7179790383502909
+ccdf_region/Central and Southern Asia[19],0.6940143600911968
+ccdf_region/Central and Southern Asia[20],0.6642307823187124
+ccdf_region/Central and Southern Asia[21],0.6352553850341989
+ccdf_region/Central and Southern Asia[22],0.6023326641031749
+ccdf_region/Central and Southern Asia[23],0.5736975533399122
+ccdf_region/Central and Southern Asia[24],0.545173035696056
+ccdf_region/Central and Southern Asia[25],0.5195069248307074
+ccdf_region/Central and Southern Asia[26],0.48982543301459824
+ccdf_region/Central and Southern Asia[27],0.4557882737264777
+ccdf_region/Central and Southern Asia[28],0.42842923741790584
+ccdf_region/Central and Southern Asia[29],0.3970888488106986
+ccdf_region/Central and Southern Asia[30],0.3673052710382142
+ccdf_region/Central and Southern Asia[31],0.3358798108006942
+ccdf_region/Central and Southern Asia[32],0.3045819580086433
+ccdf_region/Central and Southern Asia[33],0.2747898730731275
+ccdf_region/Central and Southern Asia[34],0.24401095722598432
+ccdf_region/Central and Southern Asia[35],0.21561404702759723
+ccdf_region/Central and Southern Asia[36],0.18735325143771053
+ccdf_region/Central and Southern Asia[37],0.16197638411542514
+ccdf_region/Central and Southern Asia[38],0.13581685779426278
+ccdf_region/Central and Southern Asia[39],0.11274543165345219
+ccdf_region/Central and Southern Asia[40],0.09059277912001906
+ccdf_region/Central and Southern Asia[41],0.07071153911593564
+ccdf_region/Central and Southern Asia[42],0.05380780617279746
+ccdf_region/Central and Southern Asia[43],0.03926055738932177
+ccdf_region/Central and Southern Asia[44],0.026882635178820613
+ccdf_region/Central and Southern Asia[45],0.0180947357675163
+ccdf_region/Central and Southern Asia[46],0.011697349167999471
+ccdf_region/Central and Southern Asia[47],0.006848266240174206
+ccdf_region/Central and Southern Asia[48],0.003938816483479046
+ccdf_region/Central and Southern Asia[49],0.002067240616599131
+ccdf_region/Central and Southern Asia[50],0.0007656446728144806
+ccdf_region/Central and Southern Asia[51],0.0002722292170007634
+ccdf_region/Central and Southern Asia[52],4.253581515634153e-05
+ccdf_region/Central and Southern Asia[53],8.507163031246101e-06
+ccdf_region/Central and Southern Asia[54],0.0
+ccdf_region/Central and Southern Asia[55],0.0
+ccdf_region/Central and Southern Asia[56],0.0
+ccdf_region/Central and Southern Asia[57],0.0
+ccdf_region/Central and Southern Asia[58],0.0
+ccdf_region/Central and Southern Asia[59],0.0
+ccdf_region/Eastern and South-Eastern Asia[0],0.9890892369433142
+ccdf_region/Eastern and South-Eastern Asia[1],0.9858424836965609
+ccdf_region/Eastern and South-Eastern Asia[2],0.9815924418928711
+ccdf_region/Eastern and South-Eastern Asia[3],0.9753567248202442
+ccdf_region/Eastern and South-Eastern Asia[4],0.965609497798339
+ccdf_region/Eastern and South-Eastern Asia[5],0.9564544897162923
+ccdf_region/Eastern and South-Eastern Asia[6],0.9463588986121175
+ccdf_region/Eastern and South-Eastern Asia[7],0.9371133158686806
+ccdf_region/Eastern and South-Eastern Asia[8],0.924432863274065
+ccdf_region/Eastern and South-Eastern Asia[9],0.910205674154172
+ccdf_region/Eastern and South-Eastern Asia[10],0.8969887408728611
+ccdf_region/Eastern and South-Eastern Asia[11],0.8811312078479461
+ccdf_region/Eastern and South-Eastern Asia[12],0.8582088512346023
+ccdf_region/Eastern and South-Eastern Asia[13],0.83017250989354
+ccdf_region/Eastern and South-Eastern Asia[14],0.8046443899448191
+ccdf_region/Eastern and South-Eastern Asia[15],0.7826486817903127
+ccdf_region/Eastern and South-Eastern Asia[16],0.760701744607324
+ccdf_region/Eastern and South-Eastern Asia[17],0.7328535198706873
+ccdf_region/Eastern and South-Eastern Asia[18],0.7050261969789866
+ccdf_region/Eastern and South-Eastern Asia[19],0.6727049774260074
+ccdf_region/Eastern and South-Eastern Asia[20],0.6440485480185051
+ccdf_region/Eastern and South-Eastern Asia[21],0.612173234490831
+ccdf_region/Eastern and South-Eastern Asia[22],0.580137673485313
+ccdf_region/Eastern and South-Eastern Asia[23],0.5484853129702916
+ccdf_region/Eastern and South-Eastern Asia[24],0.520267822306449
+ccdf_region/Eastern and South-Eastern Asia[25],0.49546429964884897
+ccdf_region/Eastern and South-Eastern Asia[26],0.4668984449027368
+ccdf_region/Eastern and South-Eastern Asia[27],0.438395295691433
+ccdf_region/Eastern and South-Eastern Asia[28],0.41084666406554815
+ccdf_region/Eastern and South-Eastern Asia[29],0.38409926982888354
+ccdf_region/Eastern and South-Eastern Asia[30],0.3580346691934675
+ccdf_region/Eastern and South-Eastern Asia[31],0.32995652416253274
+ccdf_region/Eastern and South-Eastern Asia[32],0.30138370213477506
+ccdf_region/Eastern and South-Eastern Asia[33],0.2735703138063653
+ccdf_region/Eastern and South-Eastern Asia[34],0.24821637589877932
+ccdf_region/Eastern and South-Eastern Asia[35],0.22022183824758934
+ccdf_region/Eastern and South-Eastern Asia[36],0.19637283317540832
+ccdf_region/Eastern and South-Eastern Asia[37],0.17035700351150995
+ccdf_region/Eastern and South-Eastern Asia[38],0.14540020065771142
+ccdf_region/Eastern and South-Eastern Asia[39],0.1218647232595731
+ccdf_region/Eastern and South-Eastern Asia[40],0.09889359567471157
+ccdf_region/Eastern and South-Eastern Asia[41],0.07774789588094311
+ccdf_region/Eastern and South-Eastern Asia[42],0.05925673039406942
+ccdf_region/Eastern and South-Eastern Asia[43],0.043629117663452455
+ccdf_region/Eastern and South-Eastern Asia[44],0.030927763223900562
+ccdf_region/Eastern and South-Eastern Asia[45],0.021020288724151404
+ccdf_region/Eastern and South-Eastern Asia[46],0.013251769689537896
+ccdf_region/Eastern and South-Eastern Asia[47],0.007838191851067378
+ccdf_region/Eastern and South-Eastern Asia[48],0.004751686082158146
+ccdf_region/Eastern and South-Eastern Asia[49],0.0025012541106961272
+ccdf_region/Eastern and South-Eastern Asia[50],0.001170503316426097
+ccdf_region/Eastern and South-Eastern Asia[51],0.0005225461234045214
+ccdf_region/Eastern and South-Eastern Asia[52],0.0002717239841703023
+ccdf_region/Eastern and South-Eastern Asia[53],9.754194303546182e-05
+ccdf_region/Eastern and South-Eastern Asia[54],1.393456329079612e-05
+ccdf_region/Eastern and South-Eastern Asia[55],0.0
+ccdf_region/Eastern and South-Eastern Asia[56],0.0
+ccdf_region/Eastern and South-Eastern Asia[57],0.0
+ccdf_region/Eastern and South-Eastern Asia[58],0.0
+ccdf_region/Eastern and South-Eastern Asia[59],0.0
+ccdf_region/Europe[0],0.9789935483870967
+ccdf_region/Europe[1],0.9782709677419354
+ccdf_region/Europe[2],0.976
+ccdf_region/Europe[3],0.9729032258064516
+ccdf_region/Europe[4],0.9687741935483871
+ccdf_region/Europe[5],0.957883870967742
+ccdf_region/Europe[6],0.9480258064516129
+ccdf_region/Europe[7],0.9430193548387097
+ccdf_region/Europe[8],0.9355354838709677
+ccdf_region/Europe[9],0.9175741935483871
+ccdf_region/Europe[10],0.9025032258064516
+ccdf_region/Europe[11],0.8854709677419355
+ccdf_region/Europe[12],0.8630193548387097
+ccdf_region/Europe[13],0.8481032258064516
+ccdf_region/Europe[14],0.8192516129032258
+ccdf_region/Europe[15],0.7925161290322581
+ccdf_region/Europe[16],0.7630967741935484
+ccdf_region/Europe[17],0.743741935483871
+ccdf_region/Europe[18],0.7093677419354838
+ccdf_region/Europe[19],0.6834064516129033
+ccdf_region/Europe[20],0.6555354838709677
+ccdf_region/Europe[21],0.6229677419354839
+ccdf_region/Europe[22],0.6037161290322581
+ccdf_region/Europe[23],0.5726967741935484
+ccdf_region/Europe[24],0.5377032258064516
+ccdf_region/Europe[25],0.5130838709677419
+ccdf_region/Europe[26],0.48402580645161286
+ccdf_region/Europe[27],0.4565677419354839
+ccdf_region/Europe[28],0.42890322580645157
+ccdf_region/Europe[29],0.4001548387096774
+ccdf_region/Europe[30],0.3670709677419355
+ccdf_region/Europe[31],0.3419354838709677
+ccdf_region/Europe[32],0.31189677419354833
+ccdf_region/Europe[33],0.28258064516129033
+ccdf_region/Europe[34],0.25584516129032253
+ccdf_region/Europe[35],0.22353548387096778
+ccdf_region/Europe[36],0.19256774193548387
+ccdf_region/Europe[37],0.16443870967741936
+ccdf_region/Europe[38],0.13935483870967746
+ccdf_region/Europe[39],0.11360000000000003
+ccdf_region/Europe[40],0.0923354838709678
+ccdf_region/Europe[41],0.07179354838709673
+ccdf_region/Europe[42],0.05507096774193554
+ccdf_region/Europe[43],0.037729032258064565
+ccdf_region/Europe[44],0.024516129032258083
+ccdf_region/Europe[45],0.013729032258064544
+ccdf_region/Europe[46],0.00861935483870968
+ccdf_region/Europe[47],0.005212903225806476
+ccdf_region/Europe[48],0.0026322580645161686
+ccdf_region/Europe[49],0.0009290322580645105
+ccdf_region/Europe[50],0.0003612903225806985
+ccdf_region/Europe[51],5.161290322586165e-05
+ccdf_region/Europe[52],0.0
+ccdf_region/Europe[53],0.0
+ccdf_region/Europe[54],0.0
+ccdf_region/Europe[55],0.0
+ccdf_region/Europe[56],0.0
+ccdf_region/Europe[57],0.0
+ccdf_region/Europe[58],0.0
+ccdf_region/Europe[59],0.0
+ccdf_region/Latin America and the Caribbean[0],0.9832081032836565
+ccdf_region/Latin America and the Caribbean[1],0.9794512017933497
+ccdf_region/Latin America and the Caribbean[2],0.9740960604425256
+ccdf_region/Latin America and the Caribbean[3],0.9673294864876084
+ccdf_region/Latin America and the Caribbean[4],0.9552907966291668
+ccdf_region/Latin America and the Caribbean[5],0.9503300261530159
+ccdf_region/Latin America and the Caribbean[6],0.9409689069699863
+ccdf_region/Latin America and the Caribbean[7],0.9304661878865872
+ccdf_region/Latin America and the Caribbean[8],0.9168292581676284
+ccdf_region/Latin America and the Caribbean[9],0.9046867865000623
+ccdf_region/Latin America and the Caribbean[10],0.89073851135373
+ccdf_region/Latin America and the Caribbean[11],0.8744655236830088
+ccdf_region/Latin America and the Caribbean[12],0.8533147909834364
+ccdf_region/Latin America and the Caribbean[13],0.8351944871102993
+ccdf_region/Latin America and the Caribbean[14],0.8166798123624891
+ccdf_region/Latin America and the Caribbean[15],0.7969197559051849
+ccdf_region/Latin America and the Caribbean[16],0.7724687616754535
+ccdf_region/Latin America and the Caribbean[17],0.7397359790775873
+ccdf_region/Latin America and the Caribbean[18],0.710116650753456
+ccdf_region/Latin America and the Caribbean[19],0.6846278384324795
+ccdf_region/Latin America and the Caribbean[20],0.6596164224334758
+ccdf_region/Latin America and the Caribbean[21],0.6278591888413798
+ccdf_region/Latin America and the Caribbean[22],0.5981568350699489
+ccdf_region/Latin America and the Caribbean[23],0.5731039063472955
+ccdf_region/Latin America and the Caribbean[24],0.5446261779235335
+ccdf_region/Latin America and the Caribbean[25],0.5184731620241604
+ccdf_region/Latin America and the Caribbean[26],0.4875876956287102
+ccdf_region/Latin America and the Caribbean[27],0.4576985346008552
+ccdf_region/Latin America and the Caribbean[28],0.43044543152476233
+ccdf_region/Latin America and the Caribbean[29],0.40344140479056834
+ccdf_region/Latin America and the Caribbean[30],0.3763958653327245
+ccdf_region/Latin America and the Caribbean[31],0.34326871186018515
+ccdf_region/Latin America and the Caribbean[32],0.3148947652455477
+ccdf_region/Latin America and the Caribbean[33],0.2833450952717008
+ccdf_region/Latin America and the Caribbean[34],0.2561957740047325
+ccdf_region/Latin America and the Caribbean[35],0.22466686039271033
+ccdf_region/Latin America and the Caribbean[36],0.19548341566690186
+ccdf_region/Latin America and the Caribbean[37],0.16555274191539704
+ccdf_region/Latin America and the Caribbean[38],0.13838266428660384
+ccdf_region/Latin America and the Caribbean[39],0.11451284818796958
+ccdf_region/Latin America and the Caribbean[40],0.0889410104196936
+ccdf_region/Latin America and the Caribbean[41],0.06918095396238944
+ccdf_region/Latin America and the Caribbean[42],0.050271908339906135
+ccdf_region/Latin America and the Caribbean[43],0.03385362613641085
+ccdf_region/Latin America and the Caribbean[44],0.023641496118560368
+ccdf_region/Latin America and the Caribbean[45],0.014882311428452866
+ccdf_region/Latin America and the Caribbean[46],0.009381875544854479
+ccdf_region/Latin America and the Caribbean[47],0.004981526837975814
+ccdf_region/Latin America and the Caribbean[48],0.002781352484536481
+ccdf_region/Latin America and the Caribbean[49],0.0009963053675952072
+ccdf_region/Latin America and the Caribbean[50],0.00039437087467308896
+ccdf_region/Latin America and the Caribbean[51],0.0001868072564240597
+ccdf_region/Latin America and the Caribbean[52],2.0756361824858516e-05
+ccdf_region/Latin America and the Caribbean[53],0.0
+ccdf_region/Latin America and the Caribbean[54],0.0
+ccdf_region/Latin America and the Caribbean[55],0.0
+ccdf_region/Latin America and the Caribbean[56],0.0
+ccdf_region/Latin America and the Caribbean[57],0.0
+ccdf_region/Latin America and the Caribbean[58],0.0
+ccdf_region/Latin America and the Caribbean[59],0.0
+ccdf_region/Northern Africa and Western Asia[0],0.9574943483518217
+ccdf_region/Northern Africa and Western Asia[1],0.9528678828663056
+ccdf_region/Northern Africa and Western Asia[2],0.9454287366594816
+ccdf_region/Northern Africa and Western Asia[3],0.9382787445455023
+ccdf_region/Northern Africa and Western Asia[4],0.9303138636244151
+ccdf_region/Northern Africa and Western Asia[5],0.9212975132748016
+ccdf_region/Northern Africa and Western Asia[6],0.9086010199253457
+ccdf_region/Northern Africa and Western Asia[7],0.8988749277114768
+ccdf_region/Northern Africa and Western Asia[8],0.8891225487618948
+ccdf_region/Northern Africa and Western Asia[9],0.8752957257767731
+ccdf_region/Northern Africa and Western Asia[10],0.8636507018558435
+ccdf_region/Northern Africa and Western Asia[11],0.8538457494348352
+ccdf_region/Northern Africa and Western Asia[12],0.8397560590925819
+ccdf_region/Northern Africa and Western Asia[13],0.8180695021292256
+ccdf_region/Northern Africa and Western Asia[14],0.7993796330371694
+ccdf_region/Northern Africa and Western Asia[15],0.779980022080858
+ccdf_region/Northern Africa and Western Asia[16],0.7581357447032228
+ccdf_region/Northern Africa and Western Asia[17],0.7372903632826875
+ccdf_region/Northern Africa and Western Asia[18],0.7128962725408758
+ccdf_region/Northern Africa and Western Asia[19],0.6918405972346354
+ccdf_region/Northern Africa and Western Asia[20],0.6680773881499396
+ccdf_region/Northern Africa and Western Asia[21],0.6441827453866779
+ccdf_region/Northern Africa and Western Asia[22],0.6130066768308711
+ccdf_region/Northern Africa and Western Asia[23],0.5886388728247727
+ccdf_region/Northern Africa and Western Asia[24],0.5642973555543873
+ccdf_region/Northern Africa and Western Asia[25],0.5396666841911572
+ccdf_region/Northern Africa and Western Asia[26],0.5154828873350508
+ccdf_region/Northern Africa and Western Asia[27],0.4825718942221755
+ccdf_region/Northern Africa and Western Asia[28],0.45723148099469013
+ccdf_region/Northern Africa and Western Asia[29],0.42805320435308347
+ccdf_region/Northern Africa and Western Asia[30],0.3974817307186793
+ccdf_region/Northern Africa and Western Asia[31],0.36451816413437776
+ccdf_region/Northern Africa and Western Asia[32],0.32808474843593927
+ccdf_region/Northern Africa and Western Asia[33],0.29333368382314284
+ccdf_region/Northern Africa and Western Asia[34],0.25708427527469635
+ccdf_region/Northern Africa and Western Asia[35],0.2246990168760843
+ccdf_region/Northern Africa and Western Asia[36],0.19425897692024607
+ccdf_region/Northern Africa and Western Asia[37],0.16397665737868672
+ccdf_region/Northern Africa and Western Asia[38],0.13366805110141422
+ccdf_region/Northern Africa and Western Asia[39],0.10877451238105251
+ccdf_region/Northern Africa and Western Asia[40],0.08543189106776716
+ccdf_region/Northern Africa and Western Asia[41],0.062089269754481924
+ccdf_region/Northern Africa and Western Asia[42],0.043451974133852045
+ccdf_region/Northern Africa and Western Asia[43],0.029283423584459234
+ccdf_region/Northern Africa and Western Asia[44],0.01850586194206405
+ccdf_region/Northern Africa and Western Asia[45],0.01117186267809267
+ccdf_region/Northern Africa and Western Asia[46],0.006282529835445083
+ccdf_region/Northern Africa and Western Asia[47],0.002654960307029053
+ccdf_region/Northern Africa and Western Asia[48],0.0016823510856421864
+ccdf_region/Northern Africa and Western Asia[49],0.0005520214499763476
+ccdf_region/Northern Africa and Western Asia[50],0.00018400714999211587
+ccdf_region/Northern Africa and Western Asia[51],2.628673571314355e-05
+ccdf_region/Northern Africa and Western Asia[52],0.0
+ccdf_region/Northern Africa and Western Asia[53],0.0
+ccdf_region/Northern Africa and Western Asia[54],0.0
+ccdf_region/Northern Africa and Western Asia[55],0.0
+ccdf_region/Northern Africa and Western Asia[56],0.0
+ccdf_region/Northern Africa and Western Asia[57],0.0
+ccdf_region/Northern Africa and Western Asia[58],0.0
+ccdf_region/Northern Africa and Western Asia[59],0.0
+ccdf_region/Northern America[0],0.9557021302034554
+ccdf_region/Northern America[1],0.9498634995914952
+ccdf_region/Northern America[2],0.940816611202997
+ccdf_region/Northern America[3],0.9336827212402606
+ccdf_region/Northern America[4],0.9238188231074268
+ccdf_region/Northern America[5],0.9155291632624594
+ccdf_region/Northern America[6],0.9060438794013909
+ccdf_region/Northern America[7],0.8945459617798857
+ccdf_region/Northern America[8],0.8814937329374489
+ccdf_region/Northern America[9],0.8665285056692505
+ccdf_region/Northern America[10],0.8542135783034095
+ccdf_region/Northern America[11],0.8380925811529801
+ccdf_region/Northern America[12],0.8237052388258972
+ccdf_region/Northern America[13],0.8073451168722476
+ccdf_region/Northern America[14],0.7885339656855908
+ccdf_region/Northern America[15],0.7735687384173924
+ccdf_region/Northern America[16],0.7521869955961182
+ccdf_region/Northern America[17],0.7360062172448838
+ccdf_region/Northern America[18],0.7109180399736963
+ccdf_region/Northern America[19],0.6882011836677759
+ccdf_region/Northern America[20],0.6638303808062491
+ccdf_region/Northern America[21],0.639080963672957
+ccdf_region/Northern America[22],0.6119801526413327
+ccdf_region/Northern America[23],0.5869318295040153
+ccdf_region/Northern America[24],0.5659884821553116
+ccdf_region/Northern America[25],0.5386684733874021
+ccdf_region/Northern America[26],0.5130223382420341
+ccdf_region/Northern America[27],0.48179662435486126
+ccdf_region/Northern America[28],0.4554331147998326
+ccdf_region/Northern America[29],0.42755514815774265
+ccdf_region/Northern America[30],0.3950740290536636
+ccdf_region/Northern America[31],0.3673355518801188
+ccdf_region/Northern America[32],0.3349540681107148
+ccdf_region/Northern America[33],0.3020146264671303
+ccdf_region/Northern America[34],0.269234601359026
+ccdf_region/Northern America[35],0.23731144012912742
+ccdf_region/Northern America[36],0.20271805192993642
+ccdf_region/Northern America[37],0.16607217583643863
+ccdf_region/Northern America[38],0.13663989797341725
+ccdf_region/Northern America[39],0.10822390052408182
+ccdf_region/Northern America[40],0.08331506685530954
+ccdf_region/Northern America[41],0.06002032560827375
+ccdf_region/Northern America[42],0.04126895562242194
+ccdf_region/Northern America[43],0.026483071956638682
+ccdf_region/Northern America[44],0.0162604866189745
+ccdf_region/Northern America[45],0.009863898132833837
+ccdf_region/Northern America[46],0.0054002351393898085
+ccdf_region/Northern America[47],0.0027897893709024624
+ccdf_region/Northern America[48],0.001255405216906147
+ccdf_region/Northern America[49],0.0005181037403104716
+ccdf_region/Northern America[50],9.963533467505226e-05
+ccdf_region/Northern America[51],0.0
+ccdf_region/Northern America[52],0.0
+ccdf_region/Northern America[53],0.0
+ccdf_region/Northern America[54],0.0
+ccdf_region/Northern America[55],0.0
+ccdf_region/Northern America[56],0.0
+ccdf_region/Northern America[57],0.0
+ccdf_region/Northern America[58],0.0
+ccdf_region/Northern America[59],0.0
+ccdf_region/Sub-Saharan Africa[0],0.9930860598420234
+ccdf_region/Sub-Saharan Africa[1],0.992278448598499
+ccdf_region/Sub-Saharan Africa[2],0.988732838261075
+ccdf_region/Sub-Saharan Africa[3],0.9862312131896704
+ccdf_region/Sub-Saharan Africa[4],0.9807355171666634
+ccdf_region/Sub-Saharan Africa[5],0.9754367994957354
+ccdf_region/Sub-Saharan Africa[6],0.9677152480942345
+ccdf_region/Sub-Saharan Africa[7],0.9597770205054464
+ccdf_region/Sub-Saharan Africa[8],0.9478204345342447
+ccdf_region/Sub-Saharan Africa[9],0.9358244528926271
+ccdf_region/Sub-Saharan Africa[10],0.9241042409439203
+ccdf_region/Sub-Saharan Africa[11],0.9116946047629365
+ccdf_region/Sub-Saharan Africa[12],0.9019835720054366
+ccdf_region/Sub-Saharan Africa[13],0.8803947446175665
+ccdf_region/Sub-Saharan Africa[14],0.8571906947426478
+ccdf_region/Sub-Saharan Africa[15],0.8361731045758072
+ccdf_region/Sub-Saharan Africa[16],0.8072566824905942
+ccdf_region/Sub-Saharan Africa[17],0.7881891780093367
+ccdf_region/Sub-Saharan Africa[18],0.7605137195422222
+ccdf_region/Sub-Saharan Africa[19],0.7299820749699608
+ccdf_region/Sub-Saharan Africa[20],0.7002777394764315
+ccdf_region/Sub-Saharan Africa[21],0.6660625997202907
+ccdf_region/Sub-Saharan Africa[22],0.6264699509523903
+ccdf_region/Sub-Saharan Africa[23],0.5893789272558946
+ccdf_region/Sub-Saharan Africa[24],0.5522682057241909
+ccdf_region/Sub-Saharan Africa[25],0.5188803750467823
+ccdf_region/Sub-Saharan Africa[26],0.4948293182579234
+ccdf_region/Sub-Saharan Africa[27],0.4634703646069297
+ccdf_region/Sub-Saharan Africa[28],0.43014162743514484
+ccdf_region/Sub-Saharan Africa[29],0.4013630901963874
+ccdf_region/Sub-Saharan Africa[30],0.3661236630094352
+ccdf_region/Sub-Saharan Africa[31],0.33712844958339083
+ccdf_region/Sub-Saharan Africa[32],0.30604526562530776
+ccdf_region/Sub-Saharan Africa[33],0.2715346583410483
+ccdf_region/Sub-Saharan Africa[34],0.24165304233064788
+ccdf_region/Sub-Saharan Africa[35],0.21470640376622607
+ccdf_region/Sub-Saharan Africa[36],0.18437173754604363
+ccdf_region/Sub-Saharan Africa[37],0.15616443752831566
+ccdf_region/Sub-Saharan Africa[38],0.12894202927098308
+ccdf_region/Sub-Saharan Africa[39],0.10475308763566882
+ccdf_region/Sub-Saharan Africa[40],0.08261272086197724
+ccdf_region/Sub-Saharan Africa[41],0.06110268481493886
+ccdf_region/Sub-Saharan Africa[42],0.04341402879823508
+ccdf_region/Sub-Saharan Africa[43],0.03191049303681526
+ccdf_region/Sub-Saharan Africa[44],0.0198554178895739
+ccdf_region/Sub-Saharan Africa[45],0.012055075147241356
+ccdf_region/Sub-Saharan Africa[46],0.006480587783402658
+ccdf_region/Sub-Saharan Africa[47],0.003013768786810367
+ccdf_region/Sub-Saharan Africa[48],0.0016546181574644825
+ccdf_region/Sub-Saharan Africa[49],0.0005515393858215312
+ccdf_region/Sub-Saharan Africa[50],0.0001378848464553828
+ccdf_region/Sub-Saharan Africa[51],5.909350562371962e-05
+ccdf_region/Sub-Saharan Africa[52],1.9697835207943548e-05
+ccdf_region/Sub-Saharan Africa[53],1.9697835207943548e-05
+ccdf_region/Sub-Saharan Africa[54],0.0
+ccdf_region/Sub-Saharan Africa[55],0.0
+ccdf_region/Sub-Saharan Africa[56],0.0
+ccdf_region/Sub-Saharan Africa[57],0.0
+ccdf_region/Sub-Saharan Africa[58],0.0
+ccdf_region/Sub-Saharan Africa[59],0.0
+n_region/Central and Southern Asia,117548
+n_region/Eastern and South-Eastern Asia,143528
+n_region/Europe,19375
+n_region/Latin America and the Caribbean,48178
+n_region/Northern Africa and Western Asia,38042
+n_region/Northern America,50183
+n_region/Sub-Saharan Africa,50767
+ks_region_max,0.08080818594002485
+ccdf_size/large[0],0.9708800749165968
+ccdf_size/large[1],0.9660300056577639
+ccdf_size/large[2],0.9594669996293189
+ccdf_size/large[3],0.9511364301461264
+ccdf_size/large[4],0.9406364008818308
+ccdf_size/large[5],0.931619095928361
+ccdf_size/large[6],0.9189574106951246
+ccdf_size/large[7],0.907165850517978
+ccdf_size/large[8],0.8925571141502624
+ccdf_size/large[9],0.8772928575609185
+ccdf_size/large[10],0.8636517939013209
+ccdf_size/large[11],0.8491210956552275
+ccdf_size/large[12],0.8298729929570595
+ccdf_size/large[13],0.8047447177946427
+ccdf_size/large[14],0.7831866866964512
+ccdf_size/large[15],0.7633532980861151
+ccdf_size/large[16],0.7411709620149443
+ccdf_size/large[17],0.7167333242288858
+ccdf_size/large[18],0.6918586729617417
+ccdf_size/large[19],0.6665196948709444
+ccdf_size/large[20],0.6424020133835379
+ccdf_size/large[21],0.6142692705386581
+ccdf_size/large[22],0.5841387517802447
+ccdf_size/large[23],0.5562830442671245
+ccdf_size/large[24],0.5304563279161871
+ccdf_size/large[25],0.5045086524767348
+ccdf_size/large[26],0.477082154632538
+ccdf_size/large[27],0.4469321263437189
+ccdf_size/large[28],0.41938076750492614
+ccdf_size/large[29],0.39273465087695336
+ccdf_size/large[30],0.3651715863199173
+ccdf_size/large[31],0.3355131981973194
+ccdf_size/large[32],0.30716194861189694
+ccdf_size/large[33],0.2779054568156545
+ccdf_size/large[34],0.2503658036951051
+ccdf_size/large[35],0.22285346391712346
+ccdf_size/large[36],0.19583276430536312
+ccdf_size/large[37],0.1693271162963107
+ccdf_size/large[38],0.14454220886903257
+ccdf_size/large[39],0.12102542091811852
+ccdf_size/large[40],0.09902647443276036
+ccdf_size/large[41],0.07838929316971344
+ccdf_size/large[42],0.06035858516885495
+ccdf_size/large[43],0.045266012447080395
+ccdf_size/large[44],0.03221413660573191
+ccdf_size/large[45],0.022463273309011433
+ccdf_size/large[46],0.014612638273796774
+ccdf_size/large[47],0.00871295627914237
+ccdf_size/large[48],0.005228554148701603
+ccdf_size/large[49],0.0026454923229998206
+ccdf_size/large[50],0.0011471603878494552
+ccdf_size/large[51],0.00046822872973451
+ccdf_size/large[52],0.00017558577365039962
+ccdf_size/large[53],6.243049729792727e-05
+ccdf_size/large[54],7.803812162254786e-06
+ccdf_size/large[55],0.0
+ccdf_size/large[56],0.0
+ccdf_size/large[57],0.0
+ccdf_size/large[58],0.0
+ccdf_size/large[59],0.0
+ccdf_size/medium[0],0.989357576480766
+ccdf_size/medium[1],0.987306653938517
+ccdf_size/medium[2],0.9835553301612397
+ccdf_size/medium[3],0.9795280640782781
+ccdf_size/medium[4],0.9724728905329415
+ccdf_size/medium[5],0.9649627850782334
+ccdf_size/medium[6],0.9564458631027848
+ccdf_size/medium[7],0.9488164312456184
+ccdf_size/medium[8],0.9392777769491222
+ccdf_size/medium[9],0.9252867562609072
+ccdf_size/medium[10],0.9134958161180138
+ccdf_size/medium[11],0.8974837044881643
+ccdf_size/medium[12],0.8794803335172949
+ccdf_size/medium[13],0.8561669376370389
+ccdf_size/medium[14],0.8334054263681518
+ccdf_size/medium[15],0.810576793997882
+ccdf_size/medium[16],0.7860030129916621
+ccdf_size/medium[17],0.7623614695046463
+ccdf_size/medium[18],0.7320600211804364
+ccdf_size/medium[19],0.7031084527840341
+ccdf_size/medium[20],0.6695031546917649
+ccdf_size/medium[21],0.6364944886117865
+ccdf_size/medium[22],0.6054025028712915
+ccdf_size/medium[23],0.572781647599302
+ccdf_size/medium[24],0.5416225407574243
+ccdf_size/medium[25],0.514498157898662
+ccdf_size/medium[26],0.48557642110287424
+ccdf_size/medium[27],0.45397729815193233
+ccdf_size/medium[28],0.427524126306997
+ccdf_size/medium[29],0.3969318198767955
+ccdf_size/medium[30],0.366704950554122
+ccdf_size/medium[31],0.3392151305878317
+ccdf_size/medium[32],0.30831705025133127
+ccdf_size/medium[33],0.27851528123741476
+ccdf_size/medium[34],0.25005593425115225
+ccdf_size/medium[35],0.2200378861327804
+ccdf_size/medium[36],0.19351013528630878
+ccdf_size/medium[37],0.16509553570096802
+ccdf_size/medium[38],0.13794877914174486
+ccdf_size/medium[39],0.11435944095580453
+ccdf_size/medium[40],0.09115791357785297
+ccdf_size/medium[41],0.06959712423370079
+ccdf_size/medium[42],0.05107170025207708
+ccdf_size/medium[43],0.034649404113777704
+ccdf_size/medium[44],0.02197843175275571
+ccdf_size/medium[45],0.012566561758871164
+ccdf_size/medium[46],0.006756857539191308
+ccdf_size/medium[47],0.003035365362528575
+ccdf_size/medium[48],0.0014095431290366278
+ccdf_size/medium[49],0.00046984770967883893
+ccdf_size/medium[50],5.9663201229076535e-05
+ccdf_size/medium[51],7.457900153662322e-06
+ccdf_size/medium[52],7.457900153662322e-06
+ccdf_size/medium[53],0.0
+ccdf_size/medium[54],0.0
+ccdf_size/medium[55],0.0
+ccdf_size/medium[56],0.0
+ccdf_size/medium[57],0.0
+ccdf_size/medium[58],0.0
+ccdf_size/medium[59],0.0
+ccdf_size/small[0],0.9958606853993931
+ccdf_size/small[1],0.9942481303249235
+ccdf_size/small[2],0.992407024137537
+ccdf_size/small[3],0.990451642393692
+ccdf_size/small[4],0.9881788285485734
+ccdf_size/small[5],0.98543621519357
+ccdf_size/small[6],0.9790113894637937
+ccdf_size/small[7],0.9727516284266795
+ccdf_size/small[8],0.9646888530543317
+ccdf_size/small[9],0.9546706959381388
+ccdf_size/small[10],0.9436875452340744
+ccdf_size/small[11],0.9314854552611196
+ccdf_size/small[12],0.9162741089680917
+ccdf_size/small[13],0.8973551557321888
+ccdf_size/small[14],0.8763538479119316
+ccdf_size/small[15],0.8522797973513465
+ccdf_size/small[16],0.827888314689488
+ccdf_size/small[17],0.8020620389298729
+ccdf_size/small[18],0.7689094302728646
+ccdf_size/small[19],0.7392485747298653
+ccdf_size/small[20],0.7092956816536943
+ccdf_size/small[21],0.6781365465926839
+ccdf_size/small[22],0.6403494292570819
+ccdf_size/small[23],0.6115138971773937
+ccdf_size/small[24],0.5788183907462194
+ccdf_size/small[25],0.552192186091395
+ccdf_size/small[26],0.5246136851327501
+ccdf_size/small[27],0.4921975189506964
+ccdf_size/small[28],0.46162245895602927
+ccdf_size/small[29],0.4297649732722171
+ccdf_size/small[30],0.39568546287949
+ccdf_size/small[31],0.36122503396523487
+ccdf_size/small[32],0.3238315324352121
+ccdf_size/small[33],0.2876696674581307
+ccdf_size/small[34],0.25218075853574917
+ccdf_size/small[35],0.21798697258656374
+ccdf_size/small[36],0.1833233871274934
+ccdf_size/small[37],0.15084373452518507
+ccdf_size/small[38],0.11869421130820113
+ccdf_size/small[39],0.09095064565689404
+ccdf_size/small[40],0.06448950569473189
+ccdf_size/small[41],0.042497809718501256
+ccdf_size/small[42],0.02544535723808672
+ccdf_size/small[43],0.014005104308188465
+ccdf_size/small[44],0.007199360056883819
+ccdf_size/small[45],0.002907678047665563
+ccdf_size/small[46],0.0011300582805338077
+ccdf_size/small[47],0.0003174321012735515
+ccdf_size/small[48],0.00015236740861124254
+ccdf_size/small[49],2.5394568101910764e-05
+ccdf_size/small[50],1.2697284050955382e-05
+ccdf_size/small[51],0.0
+ccdf_size/small[52],0.0
+ccdf_size/small[53],0.0
+ccdf_size/small[54],0.0
+ccdf_size/small[55],0.0
+ccdf_size/small[56],0.0
+ccdf_size/small[57],0.0
+ccdf_size/small[58],0.0
+ccdf_size/small[59],0.0
+n_size/large,256285
+n_size/medium,134086
+n_size/small,78757
+ks_size_max,0.09512879754280756
+ccdf_period/2012-2018[0],0.9822467469702624
+ccdf_period/2012-2018[1],0.9794326544845011
+ccdf_period/2012-2018[2],0.974440699118455
+ccdf_period/2012-2018[3],0.9681151086178523
+ccdf_period/2012-2018[4],0.9610309366645663
+ccdf_period/2012-2018[5],0.9530230082648673
+ccdf_period/2012-2018[6],0.9403290041171397
+ccdf_period/2012-2018[7],0.9299658026587057
+ccdf_period/2012-2018[8],0.9187216679003811
+ccdf_period/2012-2018[9],0.9052568471152493
+ccdf_period/2012-2018[10],0.8917859087377572
+ccdf_period/2012-2018[11],0.8781008546276527
+ccdf_period/2012-2018[12],0.8573193933795416
+ccdf_period/2012-2018[13],0.8337850155692725
+ccdf_period/2012-2018[14],0.8127404978496663
+ccdf_period/2012-2018[15],0.7919590366015551
+ccdf_period/2012-2018[16],0.7667912616310725
+ccdf_period/2012-2018[17],0.7405590255898888
+ccdf_period/2012-2018[18],0.714828432122254
+ccdf_period/2012-2018[19],0.6884799618262236
+ccdf_period/2012-2018[20],0.6577757657696237
+ccdf_period/2012-2018[21],0.6244042994439108
+ccdf_period/2012-2018[22],0.5953518533246056
+ccdf_period/2012-2018[23],0.5667276386705249
+ccdf_period/2012-2018[24],0.5395532934058471
+ccdf_period/2012-2018[25],0.5122749490710437
+ccdf_period/2012-2018[26],0.48218862984283906
+ccdf_period/2012-2018[27],0.45287312725203865
+ccdf_period/2012-2018[28],0.42542349033114524
+ccdf_period/2012-2018[29],0.3973009182506133
+ccdf_period/2012-2018[30],0.36622354906003196
+ccdf_period/2012-2018[31],0.33742192422750106
+ccdf_period/2012-2018[32],0.3088955910511859
+ccdf_period/2012-2018[33],0.27960455882982693
+ccdf_period/2012-2018[34],0.24936529979261357
+ccdf_period/2012-2018[35],0.21967662406783184
+ccdf_period/2012-2018[36],0.19230039825526268
+ccdf_period/2012-2018[37],0.16422064932125313
+ccdf_period/2012-2018[38],0.13833099845224917
+ccdf_period/2012-2018[39],0.11477826786489909
+ccdf_period/2012-2018[40],0.09224717520172765
+ccdf_period/2012-2018[41],0.07198570930424619
+ccdf_period/2012-2018[42],0.054061163688418734
+ccdf_period/2012-2018[43],0.03912812073680283
+ccdf_period/2012-2018[44],0.02773104616946953
+ccdf_period/2012-2018[45],0.0184445409664572
+ccdf_period/2012-2018[46],0.011611190299945506
+ccdf_period/2012-2018[47],0.006674293265142572
+ccdf_period/2012-2018[48],0.003909141518264048
+ccdf_period/2012-2018[49],0.0018719832622673405
+ccdf_period/2012-2018[50],0.0007463462679627719
+ccdf_period/2012-2018[51],0.00035482035690037605
+ccdf_period/2012-2018[52],0.00017741017845018803
+ccdf_period/2012-2018[53],6.729351596390654e-05
+ccdf_period/2012-2018[54],6.11759236035514e-06
+ccdf_period/2012-2018[55],0.0
+ccdf_period/2012-2018[56],0.0
+ccdf_period/2012-2018[57],0.0
+ccdf_period/2012-2018[58],0.0
+ccdf_period/2012-2018[59],0.0
+ccdf_period/2016-2022[0],0.9846415796447722
+ccdf_period/2016-2022[1],0.9810783162722361
+ccdf_period/2016-2022[2],0.9776798280845571
+ccdf_period/2016-2022[3],0.9712329989770208
+ccdf_period/2016-2022[4],0.9631590149190199
+ccdf_period/2016-2022[5],0.9559363693161144
+ccdf_period/2016-2022[6],0.948933423959685
+ccdf_period/2016-2022[7],0.9402415329584698
+ccdf_period/2016-2022[8],0.9301215903551592
+ccdf_period/2016-2022[9],0.9179213610430269
+ccdf_period/2016-2022[10],0.9059202350792637
+ccdf_period/2016-2022[11],0.8900674891694644
+ccdf_period/2016-2022[12],0.8722031128778672
+ccdf_period/2016-2022[13],0.8487226490357219
+ccdf_period/2016-2022[14],0.823470851956362
+ccdf_period/2016-2022[15],0.8013223208584788
+ccdf_period/2016-2022[16],0.7775740973409404
+ccdf_period/2016-2022[17],0.7533521451669378
+ccdf_period/2016-2022[18],0.7229923173570061
+ccdf_period/2016-2022[19],0.6947059106231934
+ccdf_period/2016-2022[20],0.6667009948301785
+ccdf_period/2016-2022[21],0.6340892394938655
+ccdf_period/2016-2022[22],0.5987449623420047
+ccdf_period/2016-2022[23],0.5668129046432274
+ccdf_period/2016-2022[24],0.5364118830370812
+ccdf_period/2016-2022[25],0.508434429774876
+ccdf_period/2016-2022[26],0.48257159138500405
+ccdf_period/2016-2022[27],0.4510995310772864
+ccdf_period/2016-2022[28],0.4234928219810097
+ccdf_period/2016-2022[29],0.3961058131312091
+ccdf_period/2016-2022[30],0.3670985149636464
+ccdf_period/2016-2022[31],0.3373222659334171
+ccdf_period/2016-2022[32],0.30565796791003275
+ccdf_period/2016-2022[33],0.27619753798411295
+ccdf_period/2016-2022[34],0.24810336896596707
+ccdf_period/2016-2022[35],0.2196659183127021
+ccdf_period/2016-2022[36],0.19146189917131817
+ccdf_period/2016-2022[37],0.16535876363686297
+ccdf_period/2016-2022[38],0.13856219919946722
+ccdf_period/2016-2022[39],0.11480024441652426
+ccdf_period/2016-2022[40],0.09169739037300983
+ccdf_period/2016-2022[41],0.07018736311644802
+ccdf_period/2016-2022[42],0.05249462764241042
+ccdf_period/2016-2022[43],0.03706068532745632
+ccdf_period/2016-2022[44],0.024510308747502596
+ccdf_period/2016-2022[45],0.01574976141926354
+ccdf_period/2016-2022[46],0.009639348314143925
+ccdf_period/2016-2022[47],0.00561608755054821
+ccdf_period/2016-2022[48],0.003295503697143265
+ccdf_period/2016-2022[49],0.0016820800120834756
+ccdf_period/2016-2022[50],0.0007140258010477352
+ccdf_period/2016-2022[51],0.0002608940426904738
+ccdf_period/2016-2022[52],8.238759242862326e-05
+ccdf_period/2016-2022[53],2.7462530809541086e-05
+ccdf_period/2016-2022[54],6.865632702357516e-06
+ccdf_period/2016-2022[55],0.0
+ccdf_period/2016-2022[56],0.0
+ccdf_period/2016-2022[57],0.0
+ccdf_period/2016-2022[58],0.0
+ccdf_period/2016-2022[59],0.0
+ccdf_period/2020-2025[0],0.9745206609504287
+ccdf_period/2020-2025[1],0.9703584731145164
+ccdf_period/2020-2025[2],0.9639902007349449
+ccdf_period/2020-2025[3],0.9586406019548533
+ccdf_period/2020-2025[4],0.9493787965902557
+ccdf_period/2020-2025[5],0.9420480963927705
+ccdf_period/2020-2025[6],0.9308114391420643
+ccdf_period/2020-2025[7],0.920949678774092
+ccdf_period/2020-2025[8],0.9062882783791215
+ccdf_period/2020-2025[9],0.8900457465690074
+ccdf_period/2020-2025[10],0.8775966802489813
+ccdf_period/2020-2025[11],0.8633102517311202
+ccdf_period/2020-2025[12],0.8473989450791191
+ccdf_period/2020-2025[13],0.823719471039672
+ccdf_period/2020-2025[14],0.8042646801489888
+ccdf_period/2020-2025[15],0.782910031747619
+ccdf_period/2020-2025[16],0.7621115916306277
+ccdf_period/2020-2025[17],0.7392945529085319
+ccdf_period/2020-2025[18],0.7116653750968678
+ccdf_period/2020-2025[19],0.6848861335399845
+ccdf_period/2020-2025[20],0.6602129840261981
+ccdf_period/2020-2025[21],0.6359335549833762
+ccdf_period/2020-2025[22],0.6048733844961628
+ccdf_period/2020-2025[23],0.5770379721520886
+ccdf_period/2020-2025[24],0.548902582306327
+ccdf_period/2020-2025[25],0.5248418868584857
+ccdf_period/2020-2025[26],0.4973814463915206
+ccdf_period/2020-2025[27],0.4652526060545459
+ccdf_period/2020-2025[28],0.43707971902107345
+ccdf_period/2020-2025[29],0.4067444941629378
+ccdf_period/2020-2025[30],0.37864660150488716
+ccdf_period/2020-2025[31],0.3476739244556658
+ccdf_period/2020-2025[32],0.3159325550583706
+ccdf_period/2020-2025[33],0.28304127190460715
+ccdf_period/2020-2025[34],0.2540809439292053
+ccdf_period/2020-2025[35],0.22424568157388192
+ccdf_period/2020-2025[36],0.1953166012549059
+ccdf_period/2020-2025[37],0.1655125865560083
+ccdf_period/2020-2025[38],0.13808339374546907
+ccdf_period/2020-2025[39],0.11268529860260479
+ccdf_period/2020-2025[40],0.08903082268829843
+ccdf_period/2020-2025[41],0.06736369772267081
+ccdf_period/2020-2025[42],0.04898382621303399
+ccdf_period/2020-2025[43],0.034722395820313445
+ccdf_period/2020-2025[44],0.022917031222658313
+ccdf_period/2020-2025[45],0.014761392895532799
+ccdf_period/2020-2025[46],0.008986825988050895
+ccdf_period/2020-2025[47],0.004724645651576154
+ccdf_period/2020-2025[48],0.0026373022023348236
+ccdf_period/2020-2025[49],0.0011999100067494606
+ccdf_period/2020-2025[50],0.0004812139089568346
+ccdf_period/2020-2025[51],0.00015623828212885105
+ccdf_period/2020-2025[52],3.124765642581462e-05
+ccdf_period/2020-2025[53],6.249531285140719e-06
+ccdf_period/2020-2025[54],0.0
+ccdf_period/2020-2025[55],0.0
+ccdf_period/2020-2025[56],0.0
+ccdf_period/2020-2025[57],0.0
+ccdf_period/2020-2025[58],0.0
+ccdf_period/2020-2025[59],0.0
+n_period/2012-2018,163463
+n_period/2016-2022,145653
+n_period/2020-2025,160012
+ks_period_max,0.02904850045936022
+ccdf_null[0],0.9999882813156058
+ccdf_null[1],0.9999754479314276
+ccdf_null[2],0.9999429296305139
+ccdf_null[3],0.9998799456750797
+ccdf_null[4],0.9997424685758234
+ccdf_null[5],0.9995417392922944
+ccdf_null[6],0.999123890681908
+ccdf_null[7],0.9986178281046957
+ccdf_null[8],0.9977168031000809
+ccdf_null[9],0.9963403528672476
+ccdf_null[10],0.9946496378409785
+ccdf_null[11],0.992520288175789
+ccdf_null[12],0.989092130883065
+ccdf_null[13],0.9834897541534071
+ccdf_null[14],0.9774322952768894
+ccdf_null[15],0.9706517747598463
+ccdf_null[16],0.9620702892494583
+ccdf_null[17],0.9514377997310525
+ccdf_null[18],0.9372290794136702
+ccdf_null[19],0.9218260153823826
+ccdf_null[20],0.9034537019504686
+ccdf_null[21],0.8805746640924991
+ccdf_null[22],0.8530655728165041
+ccdf_null[23],0.8227227629579822
+ccdf_null[24],0.7883375584162023
+ccdf_null[25],0.7506590780900625
+ccdf_null[26],0.7038945298793907
+ccdf_null[27],0.641357641558161
+ccdf_null[28],0.5765340931957439
+ccdf_null[29],0.5021173965426667
+ccdf_null[30],0.4212837102364553
+ccdf_null[31],0.33978454190769886
+ccdf_null[32],0.264863654553233
+ccdf_null[33],0.1997915268927894
+ccdf_null[34],0.14646306755940136
+ccdf_null[35],0.10313918811707742
+ccdf_null[36],0.06985295894355172
+ccdf_null[37],0.04592892912274783
+ccdf_null[38],0.028734967906417424
+ccdf_null[39],0.017345531115401946
+ccdf_null[40],0.009927981823481577
+ccdf_null[41],0.005346720849524299
+ccdf_null[42],0.0027788304181266383
+ccdf_null[43],0.0013421983691169982
+ccdf_null[44],0.000592872202977369
+ccdf_null[45],0.00024762780889626707
+ccdf_null[46],9.27411027959729e-05
+ccdf_null[47],3.255231796747069e-05
+ccdf_null[48],1.0552794900249874e-05
+ccdf_null[49],2.8775600855592397e-06
+ccdf_null[50],7.100982760041095e-07
+ccdf_null[51],1.4763429561497826e-07
+ccdf_null[52],2.710602612550399e-08
+ccdf_null[53],4.220297478046941e-09
+ccdf_null[54],5.596364975729521e-10
+ccdf_null[55],5.575264875802106e-11
+ccdf_null[56],5.113581473435736e-12
+ccdf_null[57],3.3280319537209743e-13
+ccdf_null[58],1.6211319659503494e-14
+ccdf_null[59],4.642966603209171e-16
+tail/1,0.3845411060520796
+tail/2,0.1285427431319384
+tail/3,0.029838338363943315
+tail/4,0.004921897648402994
+tail_null/1,0.4605805735472091
+tail_null/2,0.023480146913620048
+tail_null/3,0.0008223622927118454
+tail_null/4,2.3401726001528445e-05

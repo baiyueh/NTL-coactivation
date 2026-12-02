@@ -1,0 +1,292 @@
+quantity,value
+lag[0],1
+lag[1],2
+lag[2],3
+lag[3],4
+lag[4],5
+lag[5],6
+lag[6],7
+lag[7],8
+lag[8],9
+lag[9],10
+min_links,20
+jac_med[0],0.17687554390876725
+jac_med[1],0.11027777204247793
+jac_med[2],0.07613015399900647
+jac_med[3],0.061148359527692
+jac_med[4],0.05693327500925334
+jac_med[5],0.055714285714285716
+jac_med[6],0.06153120611252264
+jac_med[7],0.06264501160092807
+jac_med[8],0.06252696169058905
+jac_med[9],0.061524690880759375
+jac_q25[0],0.13923121063749888
+jac_q25[1],0.0784430253876511
+jac_q25[2],0.04801255230125523
+jac_q25[3],0.03621276537572966
+jac_q25[4],0.03385736510275936
+jac_q25[5],0.03485254691689008
+jac_q25[6],0.034767581646964536
+jac_q25[7],0.037037037037037035
+jac_q25[8],0.03450604823715331
+jac_q25[9],0.03538705640475552
+jac_q75[0],0.22483789625360232
+jac_q75[1],0.15382791986774288
+jac_q75[2],0.11234391965255158
+jac_q75[3],0.09276275195392843
+jac_q75[4],0.09072949925022362
+jac_q75[5],0.09454545454545454
+jac_q75[6],0.09643661767662284
+jac_q75[7],0.09792767167817959
+jac_q75[8],0.09247367791438199
+jac_q75[9],0.09686408465173618
+null_dist_med[0],0.018056477000560282
+null_dist_med[1],0.016455752655994957
+null_dist_med[2],0.015767922164796624
+null_dist_med[3],0.015614378663371032
+null_dist_med[4],0.016038885212938822
+null_dist_med[5],0.016860187249466127
+null_dist_med[6],0.01821453805434719
+null_dist_med[7],0.019416167485824486
+null_dist_med[8],0.019907704182280925
+null_dist_med[9],0.02162952139578371
+ratio_dist_by_lag[0],9.901889291287748
+ratio_dist_by_lag[1],6.434831168191929
+ratio_dist_by_lag[2],4.625459236624569
+ratio_dist_by_lag[3],3.6351828149685823
+ratio_dist_by_lag[4],3.286059480746612
+ratio_dist_by_lag[5],3.2993142094199874
+ratio_dist_by_lag[6],3.0816065122869287
+ratio_dist_by_lag[7],2.9819921456998792
+ratio_dist_by_lag[8],2.883251145438677
+ratio_dist_by_lag[9],2.642042627162306
+norm_med[0],1.0
+norm_med[1],0.631046354793619
+norm_med[2],0.4363177448292935
+norm_med[3],0.3455850909173118
+norm_med[4],0.32679738562091504
+norm_med[5],0.32938504248024436
+norm_med[6],0.33582217229506217
+norm_med[7],0.35806927044952097
+norm_med[8],0.35035680886718673
+norm_med[9],0.3469806368673981
+norm_q25[0],1.0
+norm_q25[1],0.5172795880432516
+norm_q25[2],0.3154934814396907
+norm_q25[3],0.23731836785634966
+norm_q25[4],0.22734581561134365
+norm_q25[5],0.22379988477980167
+norm_q25[6],0.22822363832223222
+norm_q25[7],0.23359129670847278
+norm_q25[8],0.22811996994535774
+norm_q25[9],0.20581447162126582
+norm_q75[0],1.0
+norm_q75[1],0.7223765181526927
+norm_q75[2],0.5525057004706577
+norm_q75[3],0.4565626172713788
+norm_q75[4],0.446936936936937
+norm_q75[5],0.4540938530994184
+norm_q75[6],0.459690935299616
+norm_q75[7],0.5089784962092517
+norm_q75[8],0.4822749241433748
+norm_q75[9],0.5094498635139881
+norm_region/Central and Southern Asia[0],1.0
+norm_region/Central and Southern Asia[1],0.6145626573155748
+norm_region/Central and Southern Asia[2],0.4490879879085364
+norm_region/Central and Southern Asia[3],0.3234476125291176
+norm_region/Central and Southern Asia[4],0.33457905117824144
+norm_region/Central and Southern Asia[5],0.3362780871903207
+norm_region/Central and Southern Asia[6],0.3585092158745791
+norm_region/Central and Southern Asia[7],0.40149137324278567
+norm_region/Central and Southern Asia[8],0.38558947350479794
+norm_region/Central and Southern Asia[9],0.3844481474603504
+norm_region/Eastern and South-Eastern Asia[0],1.0
+norm_region/Eastern and South-Eastern Asia[1],0.6144696989649451
+norm_region/Eastern and South-Eastern Asia[2],0.4112422020030365
+norm_region/Eastern and South-Eastern Asia[3],0.34646460200547907
+norm_region/Eastern and South-Eastern Asia[4],0.3081395348837209
+norm_region/Eastern and South-Eastern Asia[5],0.3213304561895699
+norm_region/Eastern and South-Eastern Asia[6],0.32104743568830557
+norm_region/Eastern and South-Eastern Asia[7],0.34556865288564237
+norm_region/Eastern and South-Eastern Asia[8],0.3281457438283272
+norm_region/Eastern and South-Eastern Asia[9],0.348794627864271
+norm_region/Europe[0],1.0
+norm_region/Europe[1],0.5896068462299033
+norm_region/Europe[2],0.41813220754964764
+norm_region/Europe[3],0.2968452847074617
+norm_region/Europe[4],0.2941876830959771
+norm_region/Europe[5],0.3090415467048514
+norm_region/Europe[6],0.38778364818982297
+norm_region/Europe[7],0.41043685501539756
+norm_region/Europe[8],0.3044803584981579
+norm_region/Europe[9],0.38282699866060643
+norm_region/Latin America and the Caribbean[0],1.0
+norm_region/Latin America and the Caribbean[1],0.6574445931875651
+norm_region/Latin America and the Caribbean[2],0.4427693872995072
+norm_region/Latin America and the Caribbean[3],0.386893651471878
+norm_region/Latin America and the Caribbean[4],0.3480764148814288
+norm_region/Latin America and the Caribbean[5],0.36782454466135217
+norm_region/Latin America and the Caribbean[6],0.3323823716501044
+norm_region/Latin America and the Caribbean[7],0.325811741812402
+norm_region/Latin America and the Caribbean[8],0.36601796938698483
+norm_region/Latin America and the Caribbean[9],0.31464007862292437
+norm_region/Northern Africa and Western Asia[0],1.0
+norm_region/Northern Africa and Western Asia[1],0.6433920259056871
+norm_region/Northern Africa and Western Asia[2],0.39277765067425646
+norm_region/Northern Africa and Western Asia[3],0.3250462962962962
+norm_region/Northern Africa and Western Asia[4],0.33954586041737944
+norm_region/Northern Africa and Western Asia[5],0.2854397541511563
+norm_region/Northern Africa and Western Asia[6],0.3322974111276582
+norm_region/Northern Africa and Western Asia[7],0.3919313804285486
+norm_region/Northern Africa and Western Asia[8],0.3709654686398872
+norm_region/Northern Africa and Western Asia[9],0.4109158980567513
+norm_region/Northern America[0],1.0
+norm_region/Northern America[1],0.6622693313978145
+norm_region/Northern America[2],0.46676766540678327
+norm_region/Northern America[3],0.396702228855395
+norm_region/Northern America[4],0.3406381891069213
+norm_region/Northern America[5],0.3592202003879809
+norm_region/Northern America[6],0.37836169946276876
+norm_region/Northern America[7],0.38424499229583975
+norm_region/Northern America[8],0.3656639175972261
+norm_region/Northern America[9],0.315638099493362
+norm_region/Sub-Saharan Africa[0],1.0
+norm_region/Sub-Saharan Africa[1],0.6458280042973347
+norm_region/Sub-Saharan Africa[2],0.4840826521236353
+norm_region/Sub-Saharan Africa[3],0.34768769299099866
+norm_region/Sub-Saharan Africa[4],0.3166518856370624
+norm_region/Sub-Saharan Africa[5],0.2996767974092245
+norm_region/Sub-Saharan Africa[6],0.3153166815411791
+norm_region/Sub-Saharan Africa[7],0.33676066320949305
+norm_region/Sub-Saharan Africa[8],0.31016042780748665
+norm_region/Sub-Saharan Africa[9],0.2770245474261685
+ncity_lag4plus,546
+jac_lag4plus_med,0.0629857798975446
+null_dist_lag4plus_med,0.017097030957110074
+ratio_dist_lag4plus_all,3.240506916212014
+ratio_dist_lag4plus_q[0],2.187623023497294
+ratio_dist_lag4plus_q[1],3.240506916212014
+ratio_dist_lag4plus_q[2],5.42796245608982
+share_above_dist_lag4plus,0.9835164835164835
+ratio_dist_lag4plus_by_region/Central and Southern Asia,2.471655536987753
+ratio_dist_lag4plus_by_region/Eastern and South-Eastern Asia,3.7944285633306505
+ratio_dist_lag4plus_by_region/Europe,4.265993524785371
+ratio_dist_lag4plus_by_region/Latin America and the Caribbean,3.651456144681425
+ratio_dist_lag4plus_by_region/Northern Africa and Western Asia,4.890877054938937
+ratio_dist_lag4plus_by_region/Northern America,3.7645947044301966
+ratio_dist_lag4plus_by_region/Sub-Saharan Africa,2.164763890147566
+ncity_pairs,570
+recurrence_by_length[0]/length_bin,0
+recurrence_by_length[0]/links,354680
+recurrence_by_length[0]/recur,108779
+recurrence_by_length[0]/expected,39555.59953141761
+recurrence_by_length[0]/label,<0.125
+recurrence_by_length[0]/observed,0.3066961768354573
+recurrence_by_length[0]/baseline,0.11152475338732833
+recurrence_by_length[0]/ratio,2.750027841534817
+recurrence_by_length[1]/length_bin,1
+recurrence_by_length[1]/links,724825
+recurrence_by_length[1]/recur,182714
+recurrence_by_length[1]/expected,87415.04559461244
+recurrence_by_length[1]/label,0.125-0.25
+recurrence_by_length[1]/observed,0.2520801572793433
+recurrence_by_length[1]/baseline,0.12060158741021963
+recurrence_by_length[1]/ratio,2.0901893805253704
+recurrence_by_length[2]/length_bin,2
+recurrence_by_length[2]/links,973101
+recurrence_by_length[2]/recur,163171
+recurrence_by_length[2]/expected,57898.783636635344
+recurrence_by_length[2]/label,0.25-0.5
+recurrence_by_length[2]/observed,0.167681463691847
+recurrence_by_length[2]/baseline,0.05949925407191581
+recurrence_by_length[2]/ratio,2.818211191171793
+recurrence_by_length[3]/length_bin,3
+recurrence_by_length[3]/links,630089
+recurrence_by_length[3]/recur,81572
+recurrence_by_length[3]/expected,21708.654259299863
+recurrence_by_length[3]/label,0.5-0.75
+recurrence_by_length[3]/observed,0.12946107613368904
+recurrence_by_length[3]/baseline,0.03445331414974688
+recurrence_by_length[3]/ratio,3.757579766376123
+recurrence_by_length[4]/length_bin,4
+recurrence_by_length[4]/links,381576
+recurrence_by_length[4]/recur,36880
+recurrence_by_length[4]/expected,7975.70381604163
+recurrence_by_length[4]/label,0.75-1
+recurrence_by_length[4]/observed,0.0966517810344466
+recurrence_by_length[4]/baseline,0.02090200593339631
+recurrence_by_length[4]/ratio,4.624043325909722
+recurrence_by_length[5]/length_bin,5
+recurrence_by_length[5]/links,371873
+recurrence_by_length[5]/recur,24455
+recurrence_by_length[5]/expected,4542.645796049806
+recurrence_by_length[5]/label,1-1.5
+recurrence_by_length[5]/observed,0.06576169821417527
+recurrence_by_length[5]/baseline,0.012215583804282124
+recurrence_by_length[5]/ratio,5.383426553147855
+recurrence_by_length[6]/length_bin,6
+recurrence_by_length[6]/links,147517
+recurrence_by_length[6]/recur,6846
+recurrence_by_length[6]/expected,1290.4399926065082
+recurrence_by_length[6]/label,1.5-2
+recurrence_by_length[6]/observed,0.046408210579119695
+recurrence_by_length[6]/baseline,0.008747737498773079
+recurrence_by_length[6]/ratio,5.3051672601777
+recurrence_by_length[7]/length_bin,7
+recurrence_by_length[7]/links,60613
+recurrence_by_length[7]/recur,2996
+recurrence_by_length[7]/expected,810.6242840041017
+recurrence_by_length[7]/label,>2
+recurrence_by_length[7]/observed,0.0494283404550179
+recurrence_by_length[7]/baseline,0.013373769389472583
+recurrence_by_length[7]/ratio,3.695916911347848
+share_pers_q[0],0.08306182172905743
+share_pers_q[1],0.1359360301034807
+share_pers_q[2],0.21680811917621223
+share_pers_region/Australia and New Zealand,0.1423763211831371
+share_pers_region/Central and Southern Asia,0.14042160374271734
+share_pers_region/Eastern and South-Eastern Asia,0.11941238891099615
+share_pers_region/Europe,0.10199138304232204
+share_pers_region/Latin America and the Caribbean,0.15345699831365936
+share_pers_region/Northern Africa and Western Asia,0.2050520059435364
+share_pers_region/Northern America,0.17647058823529413
+share_pers_region/Sub-Saharan Africa,0.12669307436749297
+Lp_med,0.19996853242180826
+Lt_med,0.41256904025161983
+Lp_lt_Lt_share,0.9777777777777777
+wp_gt_wt_share,0.9232323232323232
+ncity_pers,495
+Lbins[0],0.0
+Lbins[1],0.0625
+Lbins[2],0.125
+Lbins[3],0.25
+Lbins[4],0.375
+Lbins[5],0.5
+Lbins[6],0.75
+Lbins[7],1.0
+Lbins[8],1.5
+Lbins[9],2.0
+Lbins[10],3.0
+Lbins[11],5.0
+L_pers_hist[0],0.003642077746611252
+L_pers_hist[1],2.808864347289736
+L_pers_hist[2],2.4048874333631947
+L_pers_hist[3],1.2500550717401202
+L_pers_hist[4],0.87527352297593
+L_pers_hist[5],0.5460179460443805
+L_pers_hist[6],0.2547692126944032
+L_pers_hist[7],0.08758609548705447
+L_pers_hist[8],0.021338463571879636
+L_pers_hist[9],0.0032822757111597373
+L_pers_hist[10],0.0
+L_tr_hist[0],0.003083291699379059
+L_tr_hist[1],1.3133680679466133
+L_tr_hist[2],1.4487359931482406
+L_tr_hist[3],1.1393333809149953
+L_tr_hist[4],0.995880379701663
+L_tr_hist[5],0.7198401256155877
+L_tr_hist[6],0.4520905003211762
+L_tr_hist[7],0.22711012775676254
+L_tr_hist[8],0.09069730925701235
+L_tr_hist[9],0.01769609592463065
+L_tr_hist[10],7.279994290200557e-05
