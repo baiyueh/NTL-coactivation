@@ -1,6 +1,6 @@
 # Nighttime light coactivation networks
 
-Code and data for B. He and A. Kirkley, *Nighttime light coactivation networks map coordinated urban growth worldwide* (2026).
+Code and data for B. He and A. Kirkley, *Nighttime light coactivation networks map coordinated urban growth worldwide*, [arXiv:2612.03318](https://arxiv.org/abs/2612.03318) (2026).
 
 We build coactivation networks from monthly NASA Black Marble nighttime radiance for 650 cities worldwide. In each city, two cells of an H3 grid are linked when their months of anomalous brightening share enough information to justify the link under the minimum description length principle. Networks are built for eleven overlapping four-year windows from 2012 to 2025. This repository contains the networks, the code that builds and analyses them, and the inputs needed to reproduce the figures, tables and numbers reported in the paper.
 
@@ -70,7 +70,17 @@ Each script lists its options with `--help`. `pipeline.py` also contains the cod
 
 The code is released under the MIT licence (`LICENSE`). The coactivation networks and the other data derived in this study are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), subject to the terms of the data sources below.
 
-If you use the code or the networks, please cite B. He and A. Kirkley, *Nighttime light coactivation networks map coordinated urban growth worldwide* (2026).
+If you use the code or the networks, please cite:
+
+```bibtex
+@article{he2026coactivation,
+  author  = {He, Baiyue and Kirkley, Alec},
+  title   = {Nighttime light coactivation networks map coordinated urban growth worldwide},
+  journal = {arXiv preprint arXiv:2612.03318},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.03318}
+}
+```
 
 ## Data sources
 
